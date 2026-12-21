@@ -16,6 +16,11 @@ React 19 · TypeScript · Vite 7 · Zustand · Tauri 2
 
 </div>
 
+<p align="center">
+  <img src="./assets/screenshot-main.webp" alt="Baker AI Chat 主界面：角色列表、聊天区域与输入栏" width="100%" />
+</p>
+<p align="center"><sub>主界面示意：当前版本构建，使用合成对话数据</sub></p>
+
 > **非官方同人项目**：Baker AI Chat 是非营利粉丝作品，与上海鹰角网络科技有限公司及其关联公司无关。《明日方舟》《明日方舟：终末地》及其角色、美术、设定等知识产权归相应权利人所有。本项目不包含、也不代表任何官方内容。
 
 ## 目录
@@ -29,7 +34,6 @@ React 19 · TypeScript · Vite 7 · Zustand · Tauri 2
 - [项目结构](#项目结构)
 - [数据与安全](#数据与安全)
 - [开发与测试](#开发与测试)
-- [常见问题](#常见问题)
 - [许可与声明](#许可与声明)
 
 ## 项目简介
@@ -246,6 +250,8 @@ Windows/Android 平台配置中的前端中间产物分别位于 `.audit/windows
 ├── README.md                  # 项目说明
 ├── LICENSE                    # GNU AGPL-3.0 许可证
 ├── NOTICE                     # 修改声明与 LivingMemory 来源说明
+├── assets/
+│   └── screenshot-main.webp   # README 主界面截图
 ├── index.html                 # Vite HTML 入口与启动屏骨架
 ├── package.json               # 前端依赖与脚本
 ├── pnpm-lock.yaml             # 依赖锁定
@@ -313,28 +319,6 @@ cargo test --manifest-path src-tauri/Cargo.toml --lib
 ```
 
 当前自动化测试覆盖仍在随 v5 迭代补充。测试中不要写入真实凭证、私有服务器地址或本机用户目录。
-
-## 常见问题
-
-**Q：为什么仓库里没有后端？可以单独运行吗？**
-
-可以。Web 前端只需要 Node.js 与 pnpm 即可开发、构建；聊天时连接兼容后端或自定义 API。本仓库不包含 Baker 后端源码与数据，也不会替你部署服务。
-
-**Q：为什么 Tauri 客户端首次打开没有内容或无法登录？**
-
-Tauri 没有 Web 的同源后端。请在设置中选择主线路/备用线路并填写服务地址，或切换到自定义 API 并填写模型接口、密钥与模型名。仅构建时必填的站点地址见[运行配置](#运行配置)。
-
-**Q：API Key 会随聊天记录或云同步上传吗？**
-
-不会。Key 只保存在本机浏览器 / WebView 的 `localStorage` 中，归档和同步均不包含它；但它会随你所发起的请求发送到对应的模型或后端服务，请使用可信服务并保护设备。
-
-**Q：AGPL-3.0 对部署或分发有什么要求？**
-
-本项目采用 **GNU Affero General Public License v3.0（AGPL-3.0）**。分发修改后的版本时，需要按许可证提供完整的对应源码并保留原有声明；如果你修改了本程序，并让他人通过网络与它交互，还需要按许可证第 13 条向这些用户提供对应源码。完整条款以仓库根目录的 [LICENSE](./LICENSE) 为准，本说明不构成法律意见。
-
-**Q：为什么没有 Releases 或 APK/EXE 下载？**
-
-本仓库只维护客户端源码及构建配置，不在此发布预编译安装包或创建 Release。请按[快速开始](#快速开始)或[原生客户端](#原生客户端)自行构建；正式签名与分发所需的证书、凭据由使用者自备。
 
 ## 许可与声明
 
