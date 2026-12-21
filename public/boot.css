@@ -1,0 +1,305 @@
+html,
+body {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  background: #141414;
+}
+
+#root {
+  height: 100%;
+}
+
+.boot {
+  position: fixed;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  z-index: 99999;
+  overflow: hidden;
+  background-color: #141414;
+  background-image: var(--boot-bg-img, none);
+  background-size: cover;
+  background-position: 50%;
+  background-repeat: no-repeat;
+  color: #fff;
+  font-family:
+    ui-sans-serif,
+    system-ui,
+    -apple-system,
+    "Segoe UI",
+    Roboto,
+    "Helvetica Neue",
+    Arial,
+    "Microsoft YaHei",
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+
+  pointer-events: none;
+}
+
+.boot--fadeout {
+  opacity: 0;
+  transition: opacity 0.5s ease;
+}
+
+.boot__plate {
+  position: absolute;
+  left: 64.453125%;
+  top: calc(var(--u) * 27.625);
+  width: calc(var(--u) * 16.5);
+  height: calc(var(--u) * 16.75);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.boot__plate-img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  user-select: none;
+  -webkit-user-drag: none;
+}
+
+.boot__deco {
+  position: absolute;
+  left: 64.453125%;
+  top: calc(var(--u) * 59.375);
+  white-space: nowrap;
+}
+
+.boot__mark {
+  width: calc(var(--u) * 8.8125);
+  height: calc(var(--u) * 4);
+  margin-left: calc(var(--u) * -0.5);
+  background-size: 100% 100%;
+  background-repeat: no-repeat;
+  background-position: 50%;
+}
+
+.boot__divider {
+  width: calc(var(--u) * 70);
+  height: 2px;
+  margin-top: calc(var(--u) * 1.25);
+  margin-left: calc(var(--u) * -21.625);
+  margin-bottom: calc(var(--u) * 1);
+  background-image: linear-gradient(
+    90deg,
+    rgba(255, 255, 255, 0) 0,
+    rgba(255, 255, 255, 0.1) 50%,
+    rgba(255, 255, 255, 0) 100%
+  );
+}
+
+.boot__line {
+  margin: 0;
+  font-size: max(13px, calc(var(--u) * 1.6));
+  font-weight: 500;
+  letter-spacing: 0.04em;
+  line-height: 1.35;
+  color: #fff;
+  animation: boot-line-in 0.24s cubic-bezier(0.2, 0.7, 0.1, 1) both;
+}
+
+.boot__triangles {
+  position: absolute;
+  left: calc(var(--u) * -3.375);
+  top: calc(var(--u) * 1.5);
+  width: calc(var(--u) * 1.4375);
+  height: calc(var(--u) * 1.3125);
+  background-size: 100% 100%;
+  background-repeat: no-repeat;
+}
+
+.boot__progress {
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: calc(var(--u) * 1.25);
+  height: 100%;
+}
+
+.boot__bar {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: var(--p, 0%);
+  background-color: #fffa00;
+}
+
+.boot__ptext {
+  position: absolute;
+  left: calc(var(--u) * 3.125);
+  top: var(--p, 0%);
+  height: 0;
+}
+
+.boot__value {
+  position: absolute;
+  left: 0;
+  bottom: calc(var(--u) * 1.625);
+  display: flex;
+  align-items: baseline;
+  color: #fffa00;
+  line-height: 1;
+}
+
+.boot__value::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: 100%;
+  width: calc(var(--u) * 0.5);
+  height: calc(var(--u) * 1.875);
+  margin-bottom: calc(var(--u) * 0.25);
+  background-color: #fffa00;
+  border-radius: calc(var(--u) * 0.25);
+}
+
+.boot__num {
+  font-size: calc(var(--u) * 4.375);
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+}
+
+.boot__sym {
+  font-size: calc(var(--u) * 3.25);
+}
+
+.boot__updating {
+  position: absolute;
+  left: 0;
+  top: calc(var(--u) * -0.5);
+  color: #666;
+  font-size: 12px;
+  line-height: 1.2;
+  white-space: nowrap;
+}
+
+.boot__updating::before {
+  content: "";
+  display: block;
+  width: calc(var(--u) * 1.25);
+  height: calc(var(--u) * 0.5);
+  margin-bottom: 2px;
+  background-image: linear-gradient(
+    90deg,
+    #666 0 35%,
+    transparent 35% 65%,
+    #666 65% 100%
+  );
+}
+
+.boot__wipe {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: #fffa00;
+  transform: scaleX(0);
+  transform-origin: left;
+}
+
+.boot--wipe .boot__wipe {
+  animation: boot-wipe 0.6s cubic-bezier(1, 0, 0.7, 1) both;
+}
+
+@keyframes boot-wipe {
+  from {
+    transform: scaleX(0);
+  }
+  to {
+    transform: scaleX(1);
+  }
+}
+
+@keyframes boot-line-in {
+  from {
+    opacity: 0;
+    transform: translateY(3px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+@media (orientation: portrait) {
+  .boot__plate {
+    left: 50%;
+    top: calc(var(--u) * 50);
+    transform: translate(-50%, -50%);
+    width: calc(var(--u) * 19.3125);
+    height: calc(var(--u) * 20.9375);
+  }
+
+  .boot__deco {
+    left: calc(var(--u) * 4.625);
+    top: auto;
+    bottom: calc(var(--u) * 5.75);
+  }
+
+  .boot__triangles {
+    display: none;
+  }
+
+  .boot__progress {
+    left: 0;
+    top: auto;
+    bottom: calc(var(--u) * 17.75);
+    width: 82.4074%;
+    height: calc(var(--u) * 2.5);
+  }
+
+  .boot__bar {
+    width: var(--p, 0%);
+    height: 100%;
+  }
+
+  .boot__ptext {
+    left: var(--p, 0%);
+    top: 50%;
+    height: auto;
+    transform: translateY(-50%);
+  }
+
+  .boot__value {
+    position: static;
+    bottom: auto;
+  }
+
+  .boot__value::before {
+    display: none;
+  }
+
+  .boot__num {
+    font-size: calc(var(--u) * 2.2);
+  }
+
+  .boot__sym {
+    font-size: calc(var(--u) * 1.6);
+  }
+
+  .boot__updating {
+    display: none;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .boot__line {
+    animation: none;
+  }
+
+  .boot--fadeout {
+    transition-duration: 0.3s;
+  }
+
+  .boot--wipe .boot__wipe {
+    animation-duration: 0.01s;
+  }
+}

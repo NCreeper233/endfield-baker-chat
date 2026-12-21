@@ -1,0 +1,89 @@
+.memoryView {
+  textarea {
+    box-sizing: border-box;
+    width: 100%;
+    resize: vertical;
+    color: inherit;
+    font: inherit;
+    background: white;
+    padding: 8px;
+    border: 1px solid #c0c0bf;
+    user-select: text;
+  }
+  color: #333237;
+  overflow-wrap: anywhere;
+  min-height: 210px;
+  nav,
+  .memoryActions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    margin: 8px 0 14px;
+  }
+  button,
+  input,
+  select {
+    font: inherit;
+    color: inherit;
+    padding: 6px 12px;
+    background: #e6e5e4;
+    border: 0;
+    max-width: 100%;
+    border-radius: 3px;
+  }
+  button[aria-pressed="true"] {
+    background: #ffea32;
+    color: #222;
+    font-weight: 600;
+  }
+  button:disabled {
+    opacity: 0.48;
+  }
+  button:active {
+    transform: scale(0.96);
+  }
+  input,
+  select {
+    width: 100%;
+    margin: 4px 0 10px;
+    box-sizing: border-box;
+  }
+  :is(input, textarea, select):focus {
+    background-color: #f5f4f3;
+    outline: none;
+    box-shadow: none;
+  }
+  summary {
+    cursor: pointer;
+    padding: 5px 0;
+  }
+  small {
+    display: block;
+    color: #69686c;
+  }
+  .memoryItem {
+    padding: 10px 12px;
+    border-left: 3px solid #f6d72c;
+    margin: 12px 0;
+    background: #eeeeec;
+    white-space: pre-wrap;
+    .memoryActions {
+      margin: 8px 0 0;
+    }
+    button {
+      background: #373537;
+      color: white;
+      font-size: 13px;
+    }
+  }
+  @media (max-width: 768px) {
+    button,
+    select,
+    input {
+      min-height: 36px;
+    }
+    nav button {
+      flex: auto;
+    }
+  }
+}

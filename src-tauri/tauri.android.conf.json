@@ -1,0 +1,13 @@
+{
+  "productName": "Baker AI 5",
+  "version": "5.0.1",
+  "build": {
+    "beforeBuildCommand": "pnpm build --outDir .audit/android-dist",
+    "frontendDist": "../.audit/android-dist"
+  },
+  "bundle": {
+    "android": {
+      "versionCode": 5000001
+    }
+  }
+}

@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="100" height="148" viewBox="0 0 100 148">
+  <defs>
+    <clipPath id="source-arrow-outline">
+      <path d="M0 1.86H44.83L98.9 73.31Q99.3 73.83 98.87 74.46L44.86 145.79H0Z"/>
+    </clipPath>
+    <linearGradient id="source-arrow-horizontal-fade" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="100" y2="0">
+      <stop offset="0.00000" stop-color="#fff" stop-opacity="0.0000"/>
+      <stop offset="0.05500" stop-color="#fff" stop-opacity="0.0080"/>
+      <stop offset="0.10500" stop-color="#fff" stop-opacity="0.0240"/>
+      <stop offset="0.15500" stop-color="#fff" stop-opacity="0.0590"/>
+      <stop offset="0.20500" stop-color="#fff" stop-opacity="0.1020"/>
+      <stop offset="0.25500" stop-color="#fff" stop-opacity="0.1650"/>
+      <stop offset="0.30500" stop-color="#fff" stop-opacity="0.2390"/>
+      <stop offset="0.35500" stop-color="#fff" stop-opacity="0.3220"/>
+      <stop offset="0.40500" stop-color="#fff" stop-opacity="0.4120"/>
+      <stop offset="0.45500" stop-color="#fff" stop-opacity="0.4980"/>
+      <stop offset="0.50500" stop-color="#fff" stop-opacity="0.5800"/>
+      <stop offset="0.55500" stop-color="#fff" stop-opacity="0.6550"/>
+      <stop offset="0.60500" stop-color="#fff" stop-opacity="0.7250"/>
+      <stop offset="0.65500" stop-color="#fff" stop-opacity="0.7800"/>
+      <stop offset="0.70500" stop-color="#fff" stop-opacity="0.8270"/>
+      <stop offset="0.75500" stop-color="#fff" stop-opacity="0.8630"/>
+      <stop offset="0.80500" stop-color="#fff" stop-opacity="0.8940"/>
+      <stop offset="0.85500" stop-color="#fff" stop-opacity="0.9220"/>
+      <stop offset="0.90500" stop-color="#fff" stop-opacity="0.9450"/>
+      <stop offset="0.95500" stop-color="#fff" stop-opacity="0.9610"/>
+      <stop offset="1.00000" stop-color="#fff" stop-opacity="0.9740"/>
+    </linearGradient>
+    <linearGradient id="source-arrow-edge-brightness" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="100" y2="0">
+      <stop offset="0.00000" stop-color="#fff" stop-opacity="0.0000"/>
+      <stop offset="0.10500" stop-color="#fff" stop-opacity="0.1280"/>
+      <stop offset="0.25500" stop-color="#fff" stop-opacity="0.3290"/>
+      <stop offset="0.40500" stop-color="#fff" stop-opacity="0.5170"/>
+      <stop offset="0.55500" stop-color="#fff" stop-opacity="0.7140"/>
+      <stop offset="0.70500" stop-color="#fff" stop-opacity="0.8450"/>
+      <stop offset="0.75500" stop-color="#fff" stop-opacity="0.8500"/>
+      <stop offset="0.80500" stop-color="#fff" stop-opacity="1.0000"/>
+      <stop offset="1.00000" stop-color="#fff" stop-opacity="1.0000"/>
+    </linearGradient>
+    <linearGradient id="source-arrow-center-fade" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="0" y2="148">
+      <stop offset="0.00000" stop-color="#fff" stop-opacity="1.0000"/>
+      <stop offset="0.05405" stop-color="#fff" stop-opacity="0.9010"/>
+      <stop offset="0.10811" stop-color="#fff" stop-opacity="0.7770"/>
+      <stop offset="0.16216" stop-color="#fff" stop-opacity="0.6320"/>
+      <stop offset="0.21622" stop-color="#fff" stop-opacity="0.4850"/>
+      <stop offset="0.27027" stop-color="#fff" stop-opacity="0.3380"/>
+      <stop offset="0.32432" stop-color="#fff" stop-opacity="0.2040"/>
+      <stop offset="0.37838" stop-color="#fff" stop-opacity="0.0960"/>
+      <stop offset="0.43243" stop-color="#fff" stop-opacity="0.0170"/>
+      <stop offset="0.50000" stop-color="#fff" stop-opacity="0.0000"/>
+      <stop offset="0.56757" stop-color="#fff" stop-opacity="0.0400"/>
+      <stop offset="0.62162" stop-color="#fff" stop-opacity="0.1330"/>
+      <stop offset="0.67568" stop-color="#fff" stop-opacity="0.2510"/>
+      <stop offset="0.72973" stop-color="#fff" stop-opacity="0.3930"/>
+      <stop offset="0.78378" stop-color="#fff" stop-opacity="0.5410"/>
+      <stop offset="0.83784" stop-color="#fff" stop-opacity="0.6870"/>
+      <stop offset="0.89189" stop-color="#fff" stop-opacity="0.8240"/>
+      <stop offset="0.94595" stop-color="#fff" stop-opacity="0.9510"/>
+      <stop offset="0.98649" stop-color="#fff" stop-opacity="1.0000"/>
+      <stop offset="1.00000" stop-color="#fff" stop-opacity="1.0000"/>
+    </linearGradient>
+
+    <mask id="source-arrow-edge-mask" x="0" y="0" width="100" height="148" maskUnits="userSpaceOnUse">
+      <rect width="100" height="148" fill="url(#source-arrow-center-fade)"/>
+    </mask>
+  </defs>
+  <g id="source-arrow" clip-path="url(#source-arrow-outline)">
+    <rect id="source-arrow-base" width="100" height="148" fill="url(#source-arrow-horizontal-fade)"/>
+    <rect id="source-arrow-edge-light" width="100" height="148" fill="url(#source-arrow-edge-brightness)" mask="url(#source-arrow-edge-mask)"/>
+  </g>
+</svg>

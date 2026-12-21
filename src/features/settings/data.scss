@@ -1,0 +1,285 @@
+.prefs[role="dialog"] {
+  article.stack {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 8px;
+    .segmented {
+      width: auto;
+      min-width: min(240px, 100%);
+      button {
+        white-space: nowrap;
+      }
+    }
+  }
+  .dataTools {
+    --data-surface: #252527;
+    --data-heading: #303032;
+    --data-rule: #ffffff1c;
+    --data-muted: #bdbabd;
+    --data-accent: #e9dc79;
+    --data-danger: #f6aeaa;
+    --data-danger-rule: #b46a644d;
+    display: grid;
+    gap: 20px;
+
+    .dataOverview {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      padding: 8px 2px 13px;
+      border-bottom: 1px solid var(--data-rule);
+      h2 {
+        margin: 0;
+        color: #eae8e5;
+        font-size: 21px;
+        line-height: 1.2;
+      }
+      p {
+        margin: 8px 0 0;
+        color: var(--data-muted);
+        font-size: 13px;
+      }
+      strong {
+        color: #eee;
+        font-variant-numeric: tabular-nums;
+      }
+    }
+    .dataUsage {
+      min-height: 42px;
+      padding: 0 12px;
+      background: var(--data-surface);
+      border: 1px solid var(--data-rule);
+      color: #eae8e5;
+      white-space: nowrap;
+      font-size: 13px;
+    }
+    .dataWorkspace {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+      gap: clamp(14px, 2vw, 34px);
+      align-items: start;
+    }
+    .dataPane {
+      min-width: 0;
+      background: var(--data-surface);
+      border: 1px solid var(--data-rule);
+      border-radius: 3px;
+      h3 {
+        margin: 0;
+        padding: 10px 15px;
+        border-color: var(--data-rule);
+        background: var(--data-heading);
+        color: #e9e6df;
+        font-size: 15px;
+        &::before,
+        &::after {
+          content: none;
+        }
+        svg {
+          width: 18px;
+          height: 18px;
+          color: var(--data-accent);
+        }
+      }
+    }
+    .dataAction {
+      display: grid;
+      grid-template-columns: 22px minmax(0, 1fr) 18px;
+      align-items: center;
+      gap: 12px;
+      width: 100%;
+      min-height: 66px;
+      padding: 10px 15px;
+      border-bottom: 1px solid var(--data-rule);
+      border-radius: 0;
+      background: transparent;
+      color: #e9e9e9;
+      text-align: left;
+      transition:
+        color 150ms ease,
+        background-color 150ms ease;
+      > svg {
+        width: 18px;
+        height: 18px;
+        color: var(--data-muted);
+      }
+      strong,
+      small {
+        display: block;
+      }
+      strong {
+        font-size: 14px;
+        font-weight: 600;
+      }
+      small {
+        margin-top: 4px;
+        font-size: 12px;
+        line-height: 1.5;
+        color: var(--data-muted);
+      }
+      .dataActionArrow {
+        width: 15px;
+        height: 15px;
+        transition: transform 150ms ease;
+      }
+      &[aria-expanded="true"] .dataActionArrow {
+        transform: rotate(90deg);
+      }
+      &:active:not(:disabled) {
+        background: #ffffff12;
+      }
+    }
+    @media (hover: hover) and (pointer: fine) {
+      :is(.dataAction, .dataUsage):hover:not(:disabled) {
+        background: #ffffff12;
+        filter: none;
+        box-shadow: none;
+      }
+    }
+    .dataHint {
+      margin: 10px 15px;
+      color: var(--data-muted);
+      font-size: 12px;
+      line-height: 1.55;
+    }
+    .dataTransferBox {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      padding: 10px 15px;
+      border-bottom: 1px solid var(--data-rule);
+      background: #ffffff08;
+      font-size: 13px;
+      input {
+        flex: 1;
+        min-width: 0;
+        color: #373537;
+        background: #d7d5d7;
+        caret-color: #373537;
+        transition: background-color 150ms ease;
+        &::selection {
+          background: #ffee34;
+          color: #242424;
+        }
+      }
+      code {
+        color: var(--data-accent);
+        letter-spacing: 2px;
+      }
+      button {
+        flex-shrink: 0;
+        min-height: 36px;
+        padding-inline: 11px;
+      }
+    }
+    .dangerFold {
+      margin: 0;
+      border: 1px solid var(--data-danger-rule);
+      border-radius: 3px;
+      background: var(--data-surface);
+      > button {
+        background: #362a2b;
+        color: var(--data-danger);
+        border-color: var(--data-danger-rule);
+        &::after {
+          color: var(--data-danger);
+        }
+        &:hover,
+        &[aria-expanded="true"] {
+          background: #403031;
+        }
+        small {
+          color: #e5bab8;
+        }
+      }
+    }
+    .dataCleanupWarning {
+      display: flex;
+      align-items: flex-start;
+      gap: 11px;
+      margin: 0;
+      padding: 13px 15px;
+      background: #3c2a2b;
+      color: var(--data-danger);
+      svg {
+        width: 18px;
+        height: 18px;
+      }
+      small {
+        display: block;
+        margin-top: 3px;
+        color: #e4c9c7;
+      }
+    }
+    .dataCleanupList {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      column-gap: 12px;
+      background: #312627;
+    }
+    .dataAction[data-danger] {
+      color: var(--data-danger);
+      border-color: var(--data-danger-rule);
+      > svg {
+        color: var(--data-danger);
+      }
+      &:hover:not(:disabled),
+      &:active:not(:disabled) {
+        background: #f28f8818;
+      }
+    }
+    .dataReset {
+      background: var(--data-surface);
+    }
+    .dataWorkspace .settingsFold {
+      margin: 0;
+      > button {
+        padding-inline: 15px;
+        border-color: var(--data-rule);
+      }
+    }
+    .dataStatus {
+      position: sticky;
+      bottom: 0;
+      z-index: 2;
+      margin: 0;
+      padding: 8px 10px;
+      background: #242424;
+      border-inline-start: 2px solid #ffee34;
+      color: #eee;
+      font-size: 13px;
+      &:empty {
+        display: none;
+      }
+    }
+    @media (max-width: 768px) {
+      gap: 16px;
+      .dataOverview h2 {
+        font-size: 20px;
+      }
+      .dataWorkspace,
+      .dataCleanupList {
+        grid-template-columns: minmax(0, 1fr);
+      }
+    }
+  }
+  button.danger,
+  article button.danger {
+    background: rgba(214, 74, 74, 0.22);
+    color: #ffb3b3;
+    @media (hover: hover) and (pointer: fine) {
+      &:hover {
+        background: rgba(214, 74, 74, 0.36);
+      }
+    }
+  }
+}
+
+.bakerAlert .usageDetails > div {
+  padding: 12px 0;
+  border-top: 1px solid #0002;
+  margin-top: 10px;
+  font-variant-numeric: tabular-nums;
+}

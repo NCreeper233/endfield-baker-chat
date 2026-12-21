@@ -1,0 +1,226 @@
+.exportHost {
+  position: fixed;
+  top: 0;
+  left: -10000px;
+  --unit: 19.2px;
+  pointer-events: none;
+  -webkit-text-size-adjust: none;
+  text-size-adjust: none;
+
+  * {
+    animation: none !important;
+    transition: none !important;
+  }
+}
+
+.chat.exportCanvas {
+  display: block;
+  position: relative;
+  inset: auto;
+  width: 1323px;
+  overflow: hidden;
+  background: transparent;
+
+  &::before,
+  &::after {
+    content: none;
+  }
+
+  .conversation {
+    --head: 67.67px;
+    --gap: 6.73px;
+    --u: 1px;
+    height: auto;
+    isolation: isolate;
+  }
+
+  header .strip {
+    display: flex;
+    align-items: center;
+    color: white;
+
+    strong {
+      left: 48px;
+      font-size: 24.12px;
+      max-width: 80%;
+    }
+  }
+
+  .history {
+    flex: none;
+    min-height: 831px;
+    width: 1312px;
+    overflow: hidden;
+    mask-image:
+      var(--history-mask),
+      linear-gradient(
+        to right,
+        transparent calc(100% - 14px),
+        #000 calc(100% - 14px)
+      );
+    -webkit-mask-image:
+      var(--history-mask),
+      linear-gradient(
+        to right,
+        transparent calc(100% - 14px),
+        #000 calc(100% - 14px)
+      );
+  }
+}
+
+.exportFrameBackground {
+  position: absolute;
+  inset: calc(var(--head) + var(--gap)) 0 0;
+  z-index: -2;
+}
+
+.exportFrameScene {
+  position: absolute;
+  left: -546.02px;
+  top: -188.84px;
+  width: 1920px;
+  background: #141413;
+}
+
+.exportFramePicture,
+.exportFrameShade {
+  position: absolute;
+  inset: 0;
+}
+
+.exportFramePicture {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  filter: blur(16px);
+  transform: scale(1.15);
+}
+
+.exportFrameShade {
+  background: rgb(0 0 0 / 85%);
+}
+
+.exportFrameCorner {
+  position: absolute;
+  left: 1073px;
+  top: -49.4px;
+  width: 150px;
+  opacity: 0.2;
+  transform: scaleX(-1);
+  transform-origin: right center;
+}
+
+.exportEndDeco {
+  display: block;
+  width: 1252px;
+  height: 26px;
+  margin: 32px auto;
+}
+
+.exportBottomDeco {
+  position: absolute;
+  left: 546.5px;
+  bottom: 13px;
+  width: 219px;
+  height: 13px;
+}
+
+.exportAttachment {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 8px;
+
+  > img {
+    display: block;
+    max-width: 320px;
+    max-height: 240px;
+    border-radius: 12px;
+  }
+
+  .mine & {
+    align-items: flex-end;
+  }
+}
+
+.exportSubtitle {
+  margin: 0 0 12px;
+  color: #111827b3;
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+.exportActions,
+.exportPagination {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.exportActions {
+  width: 100%;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+}
+
+.exportActions .exportPagination {
+  margin-right: auto;
+
+  button {
+    min-width: 0;
+    padding-inline: 10px;
+  }
+}
+
+.exportError {
+  color: #c0392b;
+}
+
+.exportPreview {
+  max-height: min(420px, 55dvh);
+  overflow: hidden;
+  border: 1px solid rgb(17 24 39 / 14%);
+  background: rgb(17 24 39 / 5%);
+  text-align: center;
+
+  > p {
+    margin: 0;
+    padding-block: min(110px, 15dvh);
+    color: rgb(17 24 39 / 55%);
+  }
+
+  > button {
+    display: block;
+    width: 100%;
+    padding: 0;
+    background: transparent;
+    border-radius: 0;
+    cursor: zoom-in;
+
+    &:hover {
+      filter: none;
+      box-shadow: none;
+    }
+  }
+
+  img {
+    display: block;
+    max-width: 100%;
+    max-height: min(420px, 55dvh);
+    margin-inline: auto;
+  }
+
+  &[data-zoom="true"] {
+    overflow: auto;
+
+    > button {
+      width: max-content;
+      cursor: zoom-out;
+    }
+
+    img {
+      max-width: none;
+      max-height: none;
+    }
+  }
+}

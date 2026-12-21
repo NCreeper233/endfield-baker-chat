@@ -1,0 +1,126 @@
+.conversation .composeShell .choiceLayer {
+  position: absolute;
+  bottom: 100%;
+  left: 0;
+  right: 0;
+  z-index: 9;
+  pointer-events: none;
+  display: flex;
+  justify-content: flex-end;
+  padding: 0 calc(24 * var(--u)) calc(12 * var(--u));
+  opacity: 0;
+  transform: translateY(8px);
+  transition:
+    opacity 0.2s ease-out,
+    transform 0.2s ease-out;
+  &[data-open="true"] {
+    opacity: 1;
+    transform: none;
+    > div {
+      pointer-events: auto;
+    }
+    button {
+      animation: answerRise 0.25s ease-out backwards;
+    }
+  }
+  > div {
+    display: flex;
+    flex-direction: column;
+    max-width: 100%;
+    width: fit-content;
+    gap: calc(10 * var(--u));
+    max-height: 55dvh;
+    overflow: auto;
+    scrollbar-width: none;
+  }
+  p {
+    background: #1a1a1c73;
+    color: #ffffffb8;
+    font:
+      15px/1.8 Harmony,
+      sans-serif;
+    padding: 10px 18px;
+    border-radius: 99px;
+    margin: 0;
+    backdrop-filter: blur(8px);
+    border: 1px solid #d6d4d447;
+    text-align: center;
+    small {
+      font-size: 12px;
+      color: #ffffff6b;
+    }
+  }
+  button {
+    --pad: calc(128 * var(--u));
+    --end: calc(72 * var(--u));
+    flex: none;
+    justify-content: flex-start;
+    gap: calc(16 * var(--u));
+    height: calc(68 * var(--u));
+    padding: 0 var(--pad) 0 calc(20 * var(--u));
+    font-size: calc(21 * var(--u));
+    background: #1a1a1c57;
+    backdrop-filter: blur(8px) saturate(1.15);
+    border: calc(5 * var(--u)) solid #d6d4d46b;
+    box-shadow: none;
+    filter: none;
+    border-radius: 999px;
+    mask-image: linear-gradient(
+      90deg,
+      black calc(100% - var(--pad)),
+      transparent calc(100% - var(--end))
+    );
+    transition:
+      background 0.15s,
+      border-color 0.15s,
+      transform 0.15s;
+    svg {
+      width: calc(30 * var(--u));
+      height: auto;
+    }
+    span {
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+    @media (hover: hover) and (pointer: fine) {
+      &:hover {
+        background: #d6d4d46b;
+        border-color: #1a1a1c57;
+      }
+    }
+    &:active {
+      transform: scale(0.98);
+    }
+  }
+  @media (max-width: 768px), (pointer: coarse) and (max-height: 768px) {
+    padding: 0 12px 8px;
+    > div {
+      gap: 7px;
+    }
+    button {
+      --pad: 84px;
+      --end: 48px;
+      padding-left: 14px;
+      height: 52px;
+      gap: 13px;
+      font-size: 14px;
+      border-width: 4px;
+      svg {
+        width: 22px;
+      }
+    }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    transition: none;
+    &[data-open="true"] button {
+      animation: none;
+    }
+  }
+}
+@keyframes answerRise {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+}

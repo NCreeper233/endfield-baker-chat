@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, viewport-fit=cover, interactive-widget=resizes-content"
+    />
+    <meta name="theme-color" content="#151617" />
+    <title>//BAKER/会话消息</title>
+    <link
+      rel="icon"
+      type="image/webp"
+      href="./favicon-black.webp"
+      media="(prefers-color-scheme: light)"
+    />
+    <link
+      rel="icon"
+      type="image/webp"
+      href="./favicon-white.webp"
+      media="(prefers-color-scheme: dark)"
+    />
+    <link rel="stylesheet" href="./boot.css" />
+  </head>
+  <body>
+    <div id="root" inert></div>
+    <div
+      id="boot-layer"
+      class="boot"
+      role="status"
+      aria-live="polite"
+      aria-label="正在启动"
+    >
+      <div class="boot__plate">
+        <img
+          id="boot-plate"
+          class="boot__plate-img"
+          alt=""
+          decoding="async"
+          loading="eager"
+          fetchpriority="high"
+        />
+      </div>
+
+      <div class="boot__deco">
+        <div class="boot__mark" id="boot-mark"></div>
+        <div class="boot__divider"></div>
+        <p class="boot__line" id="boot-line"></p>
+        <div class="boot__triangles" id="boot-triangles"></div>
+      </div>
+
+      <div class="boot__progress">
+        <div class="boot__bar"></div>
+        <div class="boot__ptext">
+          <div class="boot__value">
+            <span class="boot__num" id="boot-num">0</span
+            ><span class="boot__sym">%</span>
+          </div>
+          <div class="boot__updating">Updating...</div>
+        </div>
+      </div>
+
+      <div class="boot__wipe"></div>
+    </div>
+
+    <script src="./boot.js?v=20261219-1"></script>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

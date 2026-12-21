@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="572" height="120" viewBox="0 0 572 120" preserveAspectRatio="none">
+  <defs>
+    <clipPath id="hud-rounded-border-shape">
+      <path clip-rule="evenodd"
+        d="M6 0H566A6 6 0 0 1 572 6V114A6 6 0 0 1 566 120H6A6 6 0 0 1 0 114V6A6 6 0 0 1 6 0Z
+           M6 2H566A4 4 0 0 1 570 6V114A4 4 0 0 1 566 118H6A4 4 0 0 1 2 114V6A4 4 0 0 1 6 2Z"/>
+    </clipPath>
+    <linearGradient id="hud-top-edge-opacity" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="572" y2="0">
+      <stop offset="0.00000" stop-color="#ccc" stop-opacity="0.1922"/>
+      <stop offset="0.02972" stop-color="#ccc" stop-opacity="0.1608"/>
+      <stop offset="0.07517" stop-color="#ccc" stop-opacity="0.2078"/>
+      <stop offset="0.10839" stop-color="#ccc" stop-opacity="0.2000"/>
+      <stop offset="0.14685" stop-color="#ccc" stop-opacity="0.1020"/>
+      <stop offset="0.22028" stop-color="#ccc" stop-opacity="0.0863"/>
+      <stop offset="0.37413" stop-color="#ccc" stop-opacity="0.0863"/>
+      <stop offset="0.41084" stop-color="#ccc" stop-opacity="0.1059"/>
+      <stop offset="0.47378" stop-color="#ccc" stop-opacity="0.2078"/>
+      <stop offset="0.52797" stop-color="#ccc" stop-opacity="0.2863"/>
+      <stop offset="0.57867" stop-color="#ccc" stop-opacity="0.3098"/>
+      <stop offset="0.61364" stop-color="#ccc" stop-opacity="0.3490"/>
+      <stop offset="0.64510" stop-color="#ccc" stop-opacity="0.4078"/>
+      <stop offset="0.67133" stop-color="#ccc" stop-opacity="0.4902"/>
+      <stop offset="0.69580" stop-color="#ccc" stop-opacity="0.4863"/>
+      <stop offset="0.74476" stop-color="#ccc" stop-opacity="0.4000"/>
+      <stop offset="0.78497" stop-color="#ccc" stop-opacity="0.3569"/>
+      <stop offset="0.86364" stop-color="#ccc" stop-opacity="0.3216"/>
+      <stop offset="0.91259" stop-color="#ccc" stop-opacity="0.3020"/>
+      <stop offset="0.94406" stop-color="#ccc" stop-opacity="0.3098"/>
+      <stop offset="0.97552" stop-color="#ccc" stop-opacity="0.3608"/>
+      <stop offset="1.00000" stop-color="#ccc" stop-opacity="0.4824"/>
+    </linearGradient>
+    <linearGradient id="hud-bottom-edge-opacity" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="572" y2="0">
+      <stop offset="0.00000" stop-color="#ccc" stop-opacity="0.9294"/>
+      <stop offset="0.02972" stop-color="#ccc" stop-opacity="0.8627"/>
+      <stop offset="0.05594" stop-color="#ccc" stop-opacity="0.8392"/>
+      <stop offset="0.07692" stop-color="#ccc" stop-opacity="0.8588"/>
+      <stop offset="0.11014" stop-color="#ccc" stop-opacity="0.8235"/>
+      <stop offset="0.15210" stop-color="#ccc" stop-opacity="0.8000"/>
+      <stop offset="0.21853" stop-color="#ccc" stop-opacity="0.7059"/>
+      <stop offset="0.24476" stop-color="#ccc" stop-opacity="0.6980"/>
+      <stop offset="0.27448" stop-color="#ccc" stop-opacity="0.7059"/>
+      <stop offset="0.30070" stop-color="#ccc" stop-opacity="0.7373"/>
+      <stop offset="0.33042" stop-color="#ccc" stop-opacity="0.8275"/>
+      <stop offset="0.36014" stop-color="#ccc" stop-opacity="0.9451"/>
+      <stop offset="0.39161" stop-color="#ccc" stop-opacity="1.0000"/>
+      <stop offset="0.95979" stop-color="#ccc" stop-opacity="1.0000"/>
+      <stop offset="1.00000" stop-color="#ccc" stop-opacity="0.9961"/>
+    </linearGradient>
+    <linearGradient id="hud-left-edge-opacity" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="0" y2="120">
+      <stop offset="0.00000" stop-color="#ccc" stop-opacity="0.1804"/>
+      <stop offset="0.06667" stop-color="#ccc" stop-opacity="0.2039"/>
+      <stop offset="0.15000" stop-color="#ccc" stop-opacity="0.2314"/>
+      <stop offset="0.21667" stop-color="#ccc" stop-opacity="0.2941"/>
+      <stop offset="0.29167" stop-color="#ccc" stop-opacity="0.3373"/>
+      <stop offset="0.37500" stop-color="#ccc" stop-opacity="0.3373"/>
+      <stop offset="0.45000" stop-color="#ccc" stop-opacity="0.3294"/>
+      <stop offset="0.51667" stop-color="#ccc" stop-opacity="0.3373"/>
+      <stop offset="0.56667" stop-color="#ccc" stop-opacity="0.3843"/>
+      <stop offset="0.62500" stop-color="#ccc" stop-opacity="0.4667"/>
+      <stop offset="0.69167" stop-color="#ccc" stop-opacity="0.5804"/>
+      <stop offset="0.78333" stop-color="#ccc" stop-opacity="0.7255"/>
+      <stop offset="0.85000" stop-color="#ccc" stop-opacity="0.8235"/>
+      <stop offset="0.91667" stop-color="#ccc" stop-opacity="0.8980"/>
+      <stop offset="1.00000" stop-color="#ccc" stop-opacity="0.9333"/>
+    </linearGradient>
+    <linearGradient id="hud-right-edge-opacity" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="0" y2="120">
+      <stop offset="0.00000" stop-color="#ccc" stop-opacity="0.4431"/>
+      <stop offset="0.05000" stop-color="#ccc" stop-opacity="0.4863"/>
+      <stop offset="0.10833" stop-color="#ccc" stop-opacity="0.5647"/>
+      <stop offset="0.19167" stop-color="#ccc" stop-opacity="0.6235"/>
+      <stop offset="0.26667" stop-color="#ccc" stop-opacity="0.6667"/>
+      <stop offset="0.36667" stop-color="#ccc" stop-opacity="0.6941"/>
+      <stop offset="0.46667" stop-color="#ccc" stop-opacity="0.7333"/>
+      <stop offset="0.56667" stop-color="#ccc" stop-opacity="0.7569"/>
+      <stop offset="0.63333" stop-color="#ccc" stop-opacity="0.8039"/>
+      <stop offset="0.70833" stop-color="#ccc" stop-opacity="0.8824"/>
+      <stop offset="0.77500" stop-color="#ccc" stop-opacity="0.9490"/>
+      <stop offset="0.88333" stop-color="#ccc" stop-opacity="0.9922"/>
+      <stop offset="1.00000" stop-color="#ccc" stop-opacity="0.9961"/>
+    </linearGradient>
+  </defs>
+  <g id="hud-rounded-border" clip-path="url(#hud-rounded-border-shape)">
+    <rect id="hud-top-edge" width="572" height="6" fill="url(#hud-top-edge-opacity)"/>
+    <rect id="hud-left-edge" y="6" width="2" height="108" fill="url(#hud-left-edge-opacity)"/>
+    <rect id="hud-right-edge" x="570" y="6" width="2" height="108" fill="url(#hud-right-edge-opacity)"/>
+    <rect id="hud-bottom-edge" y="114" width="572" height="6" fill="url(#hud-bottom-edge-opacity)"/>
+  </g>
+</svg>

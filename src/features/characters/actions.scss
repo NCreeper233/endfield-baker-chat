@@ -1,0 +1,260 @@
+.bakerAlert input.conversationTitleInput {
+  width: 100%;
+  box-sizing: border-box;
+  margin: 4px 0 12px;
+  padding: 10px 12px;
+  border: 0;
+  border-radius: 6px;
+  background: #dedddd;
+  color: #272627;
+  caret-color: currentColor;
+  font-size: 16px;
+  outline: none;
+  transition: background-color 150ms ease;
+  &:focus {
+    background: #eeeded;
+  }
+  &::placeholder {
+    color: #716f70;
+  }
+}
+.actionMenu,
+.deleteBar,
+.addHint {
+  position: fixed;
+  border: 1px solid #4c4c4c;
+  background: #1b1b1b;
+  color: #ffffffe6;
+  font-size: 13px;
+  user-select: none;
+  z-index: 3;
+  button {
+    --fill: #ffef00;
+    --ink: #161616;
+    background: linear-gradient(var(--fill), var(--fill)) left/0 100% no-repeat
+      #1b1b1b;
+    transition:
+      background-size 160ms cubic-bezier(0.7, 0, 0.2, 1),
+      color 140ms;
+    border-radius: 0;
+    min-height: 36px;
+    gap: 9px;
+    padding: 6px 10px;
+    filter: none;
+    box-shadow: none;
+    &.danger {
+      --fill: #c8403f;
+      --ink: white;
+    }
+    :where(:root:not([data-input="pointer"])) &:focus-visible {
+      outline: 1px solid #ffef00;
+      outline-offset: -2px;
+    }
+    &:enabled:is(:active, [aria-pressed="true"]) {
+      background-size: 100% 100%;
+      color: var(--ink);
+    }
+    @media (hover: hover) and (pointer: fine) {
+      &:enabled:hover {
+        background-size: 100% 100%;
+        color: var(--ink);
+      }
+    }
+  }
+}
+.actionMenu {
+  z-index: 8000;
+  display: grid;
+  min-width: min(190px, 100vw - 16px);
+  max-width: min(320px, 100vw - 16px);
+  max-height: calc(var(--view, var(--screen)) - 16px);
+  overflow: auto;
+  overscroll-behavior: contain;
+  outline: none;
+  animation: menuIn 140ms cubic-bezier(0.16, 1, 0.3, 1) both;
+  counter-reset: entry;
+  > div {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 14px;
+    min-height: 26px;
+    border-bottom: 1px solid #ffffff24;
+    background: #232323;
+    color: #ffffff9e;
+    font-size: 10px;
+    letter-spacing: 0.16em;
+    padding: 0 10px;
+    span {
+      max-width: 116px;
+      letter-spacing: 0.06em;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      white-space: nowrap;
+    }
+  }
+  hr {
+    width: 100%;
+    border: 0;
+    border-top: 1px solid #4c4c4c;
+    margin: 4px 0;
+  }
+  p {
+    margin: 0;
+    padding: 7px 10px;
+    color: #c8cbc9;
+    font-size: 12px;
+    line-height: 1.45;
+    border-bottom: 1px solid #ffffff17;
+  }
+  button {
+    justify-content: start;
+    & + button {
+      border-top: 1px solid #ffffff17;
+    }
+    &:before {
+      counter-increment: entry;
+      content: counter(entry, decimal-leading-zero) / "";
+      flex: 0 0 18px;
+      font-size: 10px;
+      letter-spacing: 0.08em;
+      opacity: 0.57;
+    }
+  }
+}
+@keyframes menuIn {
+  from {
+    opacity: 0;
+    transform: translateY(-4px);
+  }
+}
+.deleteBar {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  max-width: calc(100vw - 24px);
+  bottom: 22px;
+  left: 50%;
+  transform: translateX(-50%);
+  padding: 10px 14px;
+  white-space: nowrap;
+  span {
+    font-size: 14px;
+  }
+  div {
+    display: flex;
+    border: 1px solid #ffffff24;
+    button {
+      flex: 1;
+    }
+    button + button {
+      border-left: 1px solid #4c4c4c;
+    }
+  }
+  div:last-child {
+    border: 0;
+    gap: 8px;
+    button {
+      border: 1px solid #4c4c4c;
+    }
+  }
+  small {
+    min-width: 0;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    color: #ffffff80;
+    font-size: 12px;
+  }
+  label {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+    animation: linkIn 0.18s ease;
+    color: #ffffffc7;
+    input {
+      margin: 0;
+      accent-color: #ffef00;
+      width: 15px;
+      height: 15px;
+    }
+  }
+}
+@keyframes linkIn {
+  from {
+    transform: translateY(8px);
+    opacity: 0;
+  }
+}
+.addHint {
+  width: min(320px, 100vw - 16px);
+  display: flex;
+  gap: 8px;
+  align-items: flex-start;
+  pointer-events: none;
+  background: #232323;
+  border-color: #555;
+  color: #ededed;
+  font-size: 13px;
+  line-height: 1.5;
+  padding: 9px 10px;
+  animation:
+    hintIn 0.14s cubic-bezier(0.16, 1, 0.3, 1),
+    hintOut 0.09s 5s ease forwards;
+  &:before {
+    content: "";
+    flex: 0 0 8px;
+    height: 8px;
+    margin-top: 5px;
+    background: #ffef00;
+  }
+}
+@keyframes hintIn {
+  from {
+    opacity: 0;
+    transform: translateX(-4px);
+  }
+}
+@keyframes hintOut {
+  to {
+    opacity: 0;
+  }
+}
+@media (max-width: 768px) {
+  .actionMenu {
+    min-width: min(204px, 100vw - 16px);
+  }
+  .deleteBar {
+    bottom: 12px;
+    width: calc(100vw - 24px);
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 8px;
+    padding: 8px 10px;
+    div:first-of-type,
+    label {
+      order: -2;
+      flex: 1 1 100%;
+    }
+    label {
+      order: -1;
+    }
+    small {
+      display: none;
+    }
+    button {
+      padding: 6px 8px;
+      font-size: 12px;
+    }
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .actionMenu,
+  .deleteBar label,
+  .addHint {
+    animation: none;
+  }
+  .actionMenu button,
+  .deleteBar button {
+    transition: none;
+  }
+}

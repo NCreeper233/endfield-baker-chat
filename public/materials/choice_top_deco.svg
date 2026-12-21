@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="100%" height="16">
+  <defs>
+    <linearGradient id="choice-rule-finish">
+      <stop stop-color="#6d6d6d"/>
+      <stop offset=".16" stop-color="#6f6d6b"/>
+      <stop offset=".28" stop-color="#73716b"/>
+      <stop offset=".40" stop-color="#706e6d"/>
+      <stop offset=".54" stop-color="#6f6d6b"/>
+      <stop offset=".65" stop-color="#6a6a68"/>
+      <stop offset=".79" stop-color="#6b6c69"/>
+      <stop offset=".955" stop-color="#6a6a68"/>
+      <stop offset="1" stop-color="#696a63"/>
+    </linearGradient>
+  </defs>
+  <rect id="choice-horizontal-rule" y="12" width="100%" height="3" style="width: calc(100% - 14.8px)" fill="url(#choice-rule-finish)"/>
+  <svg x="100%" width="1312" height="16" overflow="visible">
+    <g transform="translate(-1312 0)">
+      <g id="choice-lettering" fill="none" stroke-linejoin="bevel" aria-hidden="true">
+        <g id="choice-lettering-upper" transform="translate(1277.25 4.58)" stroke="#484841" stroke-width=".73">
+          <path d="M.36 .02V2.98H2.10M.36 1.32H1.55L2.05 .79"/>
+          <path d="M3.09 3.02V.90L4.14 .08L5.24 .72V2.11H3.83M4.61 2.14L5.22 3.02"/>
+          <path d="M6.38 2.99V.07H7.82L8.57 .87L7.96 1.61H7.26M7.64 2.22H8.59V3.06"/>
+          <path d="M10.05 .03H11.10L11.91 .94V3.05M10.37 2.95V1.35L11.88 1.33"/>
+          <path d="M13.09 .04V2.92H14.22L15.21 2.18V1.41H13.81M14.11 .04H15.23"/>
+          <path d="M16.45 2.99V1.01L17.36 .13H18.96M17.31 1.51H18.68V2.92H17.63"/>
+        </g>
+        <g id="choice-lettering-lower" transform="translate(1282.16 8.79)" stroke="#54544d" stroke-width=".60">
+          <path d="M.30 2.44V.12H1.71L2.23 .70L1.71 1.29H.95M1.21 1.80L2.13 2.44"/>
+          <path d="M3.14 .13V1.84L3.76 2.41H5.02M4.04 .14H5.09V1.39H3.83"/>
+          <path d="M6.19 2.46V.72L7.28 .08L8.11 .82V2.36M6.81 1.66H7.49"/>
+          <path d="M9.25 .10H10.71L11.26 .64V1.45H9.87M9.21 1.22V2.41H10.67"/>
+          <path d="M12.43 .12V2.42H13.88M13.01 .12H14.16V1.26H13.51"/>
+        </g>
+      </g>
+      <circle id="choice-terminal-ring" cx="1304.46" cy="8.02" r="5.98" fill="none" stroke="#5d5b56" stroke-width="3.13"/>
+    </g>
+  </svg>
+</svg>

@@ -1,0 +1,131 @@
+.conversation .chatNotice {
+  --accent: #f3eb64;
+  position: relative;
+  display: flex;
+  align-items: center;
+  flex: none;
+  gap: 10px;
+  margin: 0 clamp(8px, 1.4%, 18px) 8px;
+  padding: 8px 10px 8px 12px;
+  border-radius: 6px;
+  background: #282828;
+  color: #f3f1ec;
+  font:
+    13px/1.5 Harmony,
+    sans-serif;
+  animation: noticeIn 140ms ease-out backwards;
+
+  &[data-tone="error"] {
+    --accent: #ffd29b;
+  }
+
+  &[data-tone="stopped"] {
+    --accent: #cccac3;
+  }
+
+  &::before {
+    content: "";
+    position: absolute;
+    inset: 6px auto 6px 0;
+    width: 2px;
+    border-radius: 2px;
+    background: var(--accent);
+  }
+
+  .chatNoticeIcon {
+    width: 17px;
+    height: 17px;
+    color: var(--accent);
+    stroke-width: 1.75;
+  }
+
+  .chatNoticeText {
+    flex: 1;
+    min-width: 0;
+    max-height: 6em;
+    overflow: auto;
+    overflow-wrap: anywhere;
+
+    small {
+      display: block;
+      margin-top: 1px;
+      color: #c5c3bc;
+      font-size: 11.5px;
+    }
+  }
+
+  button {
+    flex: none;
+    box-shadow: none;
+    filter: none;
+    transition: background-color 130ms ease;
+
+    svg {
+      width: 14px;
+      height: 14px;
+      stroke-width: 1.8;
+    }
+  }
+
+  .chatNoticeAction {
+    min-height: 30px;
+    padding: 4px 12px;
+    border-radius: 999px;
+    background: #f3eb64;
+    color: #1c1c19;
+    white-space: nowrap;
+
+    &:enabled:active {
+      background: #d1c945;
+    }
+  }
+
+  .chatNoticeClose {
+    width: 30px;
+    height: 30px;
+    padding: 0;
+    border-radius: 50%;
+    background: transparent;
+    color: #cbc9c3;
+
+    &:active {
+      background: #ffffff18;
+    }
+  }
+
+  @media (hover: hover) and (pointer: fine) {
+    .chatNoticeAction:enabled:hover {
+      background: #fff78b;
+    }
+
+    .chatNoticeClose:hover {
+      background: #ffffff18;
+    }
+  }
+
+  @media (max-width: 768px), (pointer: coarse) and (max-height: 768px) {
+    gap: 7px;
+    padding: 6px 6px 6px 10px;
+    font-size: 12px;
+
+    .chatNoticeAction,
+    .chatNoticeClose {
+      min-height: 38px;
+    }
+
+    .chatNoticeClose {
+      width: 36px;
+    }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    animation: none;
+  }
+}
+
+@keyframes noticeIn {
+  from {
+    opacity: 0;
+    transform: translateY(4px);
+  }
+}

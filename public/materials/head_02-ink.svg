@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1323" height="66" viewBox="0 0 1323 66">
+  <defs>
+    <clipPath id="yellow-rounded-outline">
+      <path d="M0 66V17C0 7.61 7.15 0 17 0H1304.6C1316.1 0 1323 6.15 1323 17.3V66Z" />
+    </clipPath>
+    <clipPath id="yellow-frame-content">
+      <path d="M2 65V17C2 8.72 8.72 2 17 2H1304.6C1314.18 2 1321 6.97 1321 17.3V65Z" />
+    </clipPath>
+    <clipPath id="yellow-frame-interior">
+      <path d="M1 65V17C1 7.32 7.54 0 17 0H1304.6C1315.37 0 1322 6.45 1322 17.3V65Z" />
+    </clipPath>
+    <circle id="yellow-grid-dot" r="1.23" fill="#000" opacity=".55" />
+    <g id="yellow-dot-column">
+      <use href="#yellow-grid-dot" />
+      <use href="#yellow-grid-dot" y="16.85" />
+      <use href="#yellow-grid-dot" y="33.7" />
+    </g>
+    <clipPath id="yellow-gold-accent-height"><rect x="860" y="2" width="463" height="58" /></clipPath>
+    <linearGradient id="yellow-lower-inset-shade" gradientUnits="userSpaceOnUse" x1="1216" y1="59" x2="1252" y2="59">
+      <stop stop-color="#e4dfbc" />
+      <stop offset=".58" stop-color="#e4dfbc" />
+      <stop offset=".59" stop-color="#cdcac2" />
+      <stop offset="1" stop-color="#cdcac2" />
+    </linearGradient>
+  </defs>
+  <g clip-path="url(#yellow-rounded-outline)">
+    <g id="yellow-left-accent" fill="#ffef00" clip-path="url(#yellow-frame-interior)">
+      <path d="M-6.98 27.58L18.96 1.64V27.58ZM-6.81 57.9L18.96 32.13V57.9Z" />
+    </g>
+    <g id="yellow-accent-panel" clip-path="url(#yellow-frame-content)">
+      <g clip-path="url(#yellow-gold-accent-height)">
+        <g id="yellow-triangle-transition" fill="#ffef00">
+          <path id="yellow-top-triangle-row" d="M865.9 15.6L880.23 1.27V15.6ZM896.99 16.42L910.56 2.85V16.42ZM911.15 16.42L925.13 2.44V16.42Z" />
+          <path id="yellow-second-triangle-row" d="M881.28 31.45L896.24 16.49V31.45ZM896.41 31.45L910.56 17.3V31.45ZM910.5 31.45L925.13 16.82V31.45Z" />
+          <path id="yellow-third-triangle-row" d="M866.96 45.42L881.74 30.64V45.42ZM896.55 45.42L910.56 31.41V45.42ZM910.52 45.42L925.13 30.81V45.42Z" />
+          <path id="yellow-bottom-triangle-row" d="M868.02 60L881.74 46.28V60ZM881.44 60L896.24 45.2V60ZM896.5 60L910.56 45.94V60ZM910.62 60L925.13 45.49V60Z" />
+          <path id="yellow-triangle-to-solid-panel" d="M925.57 16.44L938.03 3.98V2H1218V60H926L938.03 47.97V45.42H925.5L938.03 32.89V31.46H925.36L938.03 18.79V16.44Z" />
+        </g>
+        <g id="yellow-speech-bubble" fill="#ffb300">
+          <path d="M994 2H1004.32V13.64H1049.65V2H1059.82V23.87H1017.85L1006.21 35.3V23.87H994Z" />
+          <rect x="1009.83" y="2" width="33.33" height="2.85" />
+        </g>
+        <g id="yellow-dot-grid" transform="translate(1069.9 19.4)">
+          <use href="#yellow-dot-column" x="0.00" />
+          <use href="#yellow-dot-column" x="16.85" />
+          <use href="#yellow-dot-column" x="33.70" />
+          <use href="#yellow-dot-column" x="50.55" />
+          <use href="#yellow-dot-column" x="67.40" />
+          <use href="#yellow-dot-column" x="84.25" />
+          <use href="#yellow-dot-column" x="101.10" />
+          <use href="#yellow-dot-column" x="117.95" />
+          <use href="#yellow-dot-column" x="134.80" />
+        </g>
+        <g id="yellow-alert-emblem" fill="#3a3a3a">
+          <path id="yellow-document-outline" d="M1130.35 11.24H1156.8V20.7H1139.65V60H1130.35Z" />
+          <path id="yellow-document-content" d="M1145.15 28.94H1155.7V39.96H1145.15ZM1145.15 42.93H1155.7V45.9H1176.85V53.17H1145.15ZM1145.15 56.78H1176.85V60H1145.15ZM1183.26 45.89H1192.85V60H1183.26Z" />
+          <path id="yellow-exclamation-box" fill-rule="evenodd" d="M1162.04 3.04H1203.16V39.88H1162.04ZM1178.5 5.22H1185.65V24.28H1178.5ZM1178.5 27.02H1185.65V34.45H1178.5Z" />
+        </g>
+        <g id="yellow-end-panel" fill="#e0ddd3">
+          <path id="yellow-divider-line" d="M1211.12 2H1214.37V60H1211.12Z" />
+          <path d="M1217.63 2H1323V60H1217.63Z" />
+          <path id="yellow-lower-inset-edge" fill="url(#yellow-lower-inset-shade)" d="M1217.63 59H1323V60H1217.63Z" />
+        </g>
+        <g id="yellow-barcode" transform="translate(1273.59)">
+          <path id="yellow-barcode-caps" fill="#63625f" d="M0 18.03H18.46V20.55H0ZM0 51.79H18.46V54.04H0Z" />
+          <g id="yellow-barcode-lines" fill="#202020">
+            <rect x="1.57" y="22.00" width="15.65" height="1.30" opacity="0.88" />
+            <rect x="1.57" y="25.00" width="15.65" height="1.37" opacity="0.62" />
+            <rect x="1.57" y="28.05" width="15.65" height="1.76" opacity="0.37" />
+            <rect x="1.57" y="31.05" width="15.65" height="1.80" opacity="0.34" />
+            <rect x="1.57" y="34.03" width="15.65" height="1.82" opacity="0.31" />
+            <rect x="1.57" y="36.48" width="15.65" height="1.54" opacity="0.31" />
+            <rect x="1.57" y="39.69" width="15.65" height="1.10" opacity="0.25" />
+            <rect x="1.57" y="42.78" width="15.65" height="1.00" opacity="0.23" />
+            <rect x="1.57" y="45.78" width="15.65" height="0.95" opacity="0.19" />
+            <rect x="1.57" y="48.77" width="15.65" height="0.80" opacity="0.08" />
+          </g>
+        </g>
+      </g>
+    </g>
+    <g id="yellow-registration-marks" fill="#242424" clip-path="url(#yellow-frame-interior)">
+      <path id="yellow-upper-registration" opacity=".82" d="M1255.37 2H1256.81V9.53H1255.37Z" />
+      <path opacity=".87" d="M1250.76 3.42H1261.42V4.94H1250.76Z" />
+      <path id="yellow-lower-registration" opacity=".82" d="M1255.37 52.66H1256.81V60H1255.37Z" />
+      <path opacity=".87" d="M1250.76 57.26H1261.42V58.78H1250.76Z" />
+    </g>
+  </g>
+</svg>

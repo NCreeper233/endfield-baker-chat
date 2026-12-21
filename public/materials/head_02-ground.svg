@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1323" height="66" viewBox="0 0 1323 66">
+  <defs>
+    <clipPath id="yellow-rounded-outline">
+      <path d="M0 66V17C0 7.61 7.15 0 17 0H1304.6C1316.1 0 1323 6.15 1323 17.3V66Z" />
+    </clipPath>
+    <clipPath id="yellow-frame-content">
+      <path d="M2 65V17C2 8.72 8.72 2 17 2H1304.6C1314.18 2 1321 6.97 1321 17.3V65Z" />
+    </clipPath>
+    <clipPath id="yellow-frame-interior">
+      <path d="M1 65V17C1 7.32 7.54 0 17 0H1304.6C1315.37 0 1322 6.45 1322 17.3V65Z" />
+    </clipPath>
+    <circle id="yellow-grid-dot" r="1.23" fill="#000" opacity=".55" />
+    <g id="yellow-dot-column">
+      <use href="#yellow-grid-dot" />
+      <use href="#yellow-grid-dot" y="16.85" />
+      <use href="#yellow-grid-dot" y="33.7" />
+    </g>
+    <clipPath id="yellow-gold-accent-height"><rect x="860" y="2" width="463" height="58" /></clipPath>
+    <linearGradient id="yellow-lower-inset-shade" gradientUnits="userSpaceOnUse" x1="1216" y1="59" x2="1252" y2="59">
+      <stop stop-color="#e4dfbc" />
+      <stop offset=".58" stop-color="#e4dfbc" />
+      <stop offset=".59" stop-color="#cdcac2" />
+      <stop offset="1" stop-color="#cdcac2" />
+    </linearGradient>
+  </defs>
+  <g clip-path="url(#yellow-rounded-outline)">
+    <g id="yellow-frame">
+      <rect id="yellow-outer-rim" width="1323" height="66" fill="#777676" />
+      <path id="yellow-left-bevel" fill="#6e6e6f" d="M0 65V17C0 7.61 7.15 0 17 0V2C8.72 2 2 8.72 2 17V65Z" />
+      <path id="yellow-top-rim" fill="#818080" d="M1 16.8C1 7.32 7.54 0 17 0H1304.6C1315.37 0 1322 6.45 1322 17.3H1321C1321.2 7.44 1314.84 1 1304.6 1H17C8.39 1 1.6 8.15 1.6 17Z" />
+      <path id="yellow-upper-shadow" fill="#5a5959" d="M2 17C2 8.16 8.72 1 17 1H1304.6C1314.84 1 1321.2 7.44 1321.2 17.3C1321 6.97 1314.18 2 1304.6 2H17C8.72 2 2 8.72 2 17Z" />
+      <path id="yellow-bottom-rim" fill="#838383" d="M1 65H1322L1321.8 66H1.1Z" />
+    </g>
+    <g id="yellow-base-panel" clip-path="url(#yellow-frame-content)">
+      <rect width="1323" height="66" fill="#3c3c3c" />
+      <path id="yellow-bottom-shadow" fill="#1d1d1d" d="M0 59H1044V65H0Z" />
+      <path id="yellow-bottom-rail" fill="#313131" d="M1044 60H1323V65H1044Z" />
+      <path id="yellow-bottom-rail-highlight" fill="#535353" d="M1044 64H1323V65H1044Z" />
+    </g>
+    </g>
+</svg>

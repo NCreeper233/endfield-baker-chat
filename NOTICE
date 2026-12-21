@@ -1,0 +1,23 @@
+Baker AI Chat
+Copyright (C) 2026 NCreeper233 and contributors
+
+This project is licensed under the GNU Affero General Public License,
+version 3 (AGPL-3.0-only). See the LICENSE file for the full license text.
+
+Upstream attribution and modification notice
+--------------------------------------------
+
+The long-term memory system under src/features/memory/ is adapted from
+LivingMemory (astrbot_plugin_livingmemory):
+
+    https://github.com/lxfight-s-Astrbot-Plugins/astrbot_plugin_livingmemory
+
+LivingMemory is licensed under the GNU Affero General Public License v3.0.
+The implementation in this repository has been modified for Baker AI Chat:
+it was rewritten in TypeScript as a simplified client-side implementation,
+its prompts were rewritten, and some upstream capabilities were omitted.
+
+Modified: 2026-12-21
+
+Other third-party names, artwork, fonts, and assets remain subject to their
+respective rights holders' terms. See README.md for details.

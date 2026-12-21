@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1323" height="66" viewBox="0 0 1323 66">
+  <defs>
+    <clipPath id="cyan-rounded-outline">
+      <path d="M0 66V17C0 7.61 7.15 0 17 0H1304.6C1316.1 0 1323 6.15 1323 17.3V66Z"/>
+    </clipPath>
+    <clipPath id="cyan-frame-content">
+      <path d="M2 65V17C2 8.72 8.72 2 17 2H1304.6C1314.18 2 1321 6.97 1321 17.3V65Z"/>
+    </clipPath>
+    <clipPath id="cyan-frame-interior">
+      <path d="M1 65V17C1 7.32 7.54 0 17 0H1304.6C1315.37 0 1322 6.45 1322 17.3V65Z"/>
+    </clipPath>
+    <circle id="cyan-grid-dot" r="1.23" fill="#000" opacity=".55"/>
+    <g id="cyan-dot-column">
+      <use href="#cyan-grid-dot"/>
+      <use href="#cyan-grid-dot" y="16.85"/>
+      <use href="#cyan-grid-dot" y="33.7"/>
+    </g>
+    <clipPath id="cyan-accent-height"><rect x="925" y="2" width="398" height="58"/></clipPath>
+    <clipPath id="cyan-left-edge-accent">
+      <path d="M1 65V16C1 10.5 4.6 5.5 9 3V65Z"/>
+    </clipPath>
+    <clipPath id="cyan-filled-person-silhouette">
+      <path d="M1119.44 38.19A19.13 19.13 0 1 1 1144.32 38.19C1150.89 43.28 1154.74 50.87 1154.74 59.2V60H1109.23V59.2C1109.23 50.83 1113.08 43.16 1119.44 38.19Z"/>
+    </clipPath>
+  </defs>
+  <g clip-path="url(#cyan-rounded-outline)">
+    <g id="cyan-frame">
+      <rect id="cyan-outer-rim" width="1323" height="66" fill="#777676"/>
+      <path id="cyan-left-bevel" fill="#6e6e6f" d="M0 65V17C0 7.61 7.15 0 17 0V2C8.72 2 2 8.72 2 17V65Z"/>
+      <path id="cyan-top-rim" fill="#818080" d="M1 16.8C1 7.32 7.54 0 17 0H1304.6C1315.37 0 1322 6.45 1322 17.3H1321C1321.2 7.44 1314.84 1 1304.6 1H17C8.39 1 1.6 8.15 1.6 17Z"/>
+      <path id="cyan-upper-shadow" fill="#5a5959" d="M2 17C2 8.16 8.72 1 17 1H1304.6C1314.84 1 1321.2 7.44 1321.2 17.3C1321 6.97 1314.18 2 1304.6 2H17C8.72 2 2 8.72 2 17Z"/>
+      <path id="cyan-bottom-rim" fill="#838383" d="M1 65H1322L1321.8 66H1.1Z"/>
+    </g>
+    <g id="cyan-base-panel" clip-path="url(#cyan-frame-content)">
+      <rect width="1323" height="66" fill="#3c3c3c"/>
+      <path id="cyan-bottom-shadow" fill="#1d1d1d" d="M0 59H1044V65H0Z"/>
+      <path id="cyan-bottom-rail" fill="#313131" d="M1044 60H1323V65H1044Z"/>
+      <path id="cyan-bottom-rail-highlight" fill="#535353" d="M1044 64H1323V65H1044Z"/>
+    </g>
+    <g id="cyan-left-accent" fill="#19cffd">
+      <rect x="1" width="8" height="65" clip-path="url(#cyan-left-edge-accent)"/>
+      <rect x="15" width="9" height="65"/>
+    </g>
+    <g id="cyan-checker-transition" fill="#19cffd">
+      <path d="M885 2H905.9V23H885ZM905.1 23H926V44H905.1ZM885 44H905.9V65H885Z"/>
+    </g>
+    <g id="cyan-accent-panel" clip-path="url(#cyan-frame-content)">
+      <path fill="#19cffd" d="M925 2H1230V60H925Z"/>
+      <g clip-path="url(#cyan-accent-height)">
+        <path id="cyan-diagonal-arrow" fill="#198ffd" d="M1013 1H1044.7V8.15H1026L1044.8 27.18L1039.42 32.24L1020.4 12.6V32.85H1013Z"/>
+        <g id="cyan-dot-grid" transform="translate(1054.92 19.41)">
+          <use href="#cyan-dot-column" x="0.00"/>
+          <use href="#cyan-dot-column" x="16.85"/>
+          <use href="#cyan-dot-column" x="33.70"/>
+          <use href="#cyan-dot-column" x="50.55"/>
+          <use href="#cyan-dot-column" x="67.40"/>
+          <use href="#cyan-dot-column" x="84.25"/>
+          <use href="#cyan-dot-column" x="101.10"/>
+          <use href="#cyan-dot-column" x="117.95"/>
+          <use href="#cyan-dot-column" x="134.80"/>
+        </g>
+        <g id="cyan-two-person-emblem">
+          <g id="cyan-filled-person" clip-path="url(#cyan-filled-person-silhouette)">
+            <rect x="1108" y="4" width="48" height="56" fill="#3a3a3a"/>
+            <path id="cyan-torso-scanlines" d="M1108 42H1156M1108 48.49H1156" fill="none" stroke="#19cffd" stroke-width="1.05" opacity=".60"/>
+            <path d="M1108 54.91H1156" stroke="#19cffd" opacity=".81" stroke-width="1.58"/>
+            <path d="M1108 59.85H1156" stroke="#19cffd" opacity=".19" stroke-width="1.04"/>
+          </g>
+          <path id="cyan-outlined-person" fill="none" stroke="#3a3a3a" stroke-width="3.18" d="M1153.6 61V57.55C1153.6 49.28 1157.61 42.31 1164.35 38.42A17.64 17.64 0 1 1 1183.52 38.42C1190.45 42.35 1194.76 49.28 1194.76 57.55V61"/>
+          <circle id="cyan-outlined-person-head" cx="1173.89" cy="23.89" r="12.93" fill="#3a3a3a"/>
+        </g>
+      </g>
+      <g id="cyan-end-panel" fill="#c5c9c9">
+        <path id="cyan-divider-lines" d="M1204.69 2H1205.08V60H1204.69ZM1208.37 2H1209.13V60H1208.37ZM1212.37 2H1214V60H1212.37ZM1217.12 2H1219.62V60H1217.12ZM1222.87 2H1226V60H1222.87Z"/>
+        <path d="M1229.14 2H1323V60H1229.14Z"/>
+      </g>
+      <g id="cyan-barcode" transform="translate(1270.06)">
+        <path id="cyan-barcode-caps" fill="#5b5c5c" d="M0 18.03H18.46V20.55H0ZM0 51.79H18.46V54.04H0Z"/>
+        <g id="cyan-barcode-lines" fill="#202020">
+          <rect x="1.57" y="22.00" width="15.65" height="1.30" opacity="0.88"/>
+          <rect x="1.57" y="25.00" width="15.65" height="1.37" opacity="0.62"/>
+          <rect x="1.57" y="28.05" width="15.65" height="1.76" opacity="0.37"/>
+          <rect x="1.57" y="31.05" width="15.65" height="1.80" opacity="0.34"/>
+          <rect x="1.57" y="34.03" width="15.65" height="1.82" opacity="0.31"/>
+          <rect x="1.57" y="36.48" width="15.65" height="1.54" opacity="0.31"/>
+          <rect x="1.57" y="39.69" width="15.65" height="1.10" opacity="0.25"/>
+          <rect x="1.57" y="42.78" width="15.65" height="1.00" opacity="0.23"/>
+          <rect x="1.57" y="45.78" width="15.65" height="0.95" opacity="0.19"/>
+          <rect x="1.57" y="48.77" width="15.65" height="0.80" opacity="0.08"/>
+        </g>
+      </g>
+    </g>
+    <g id="cyan-registration-marks" fill="#242424" clip-path="url(#cyan-frame-interior)">
+      <path id="cyan-upper-registration" opacity=".82" d="M1251.75 2H1253.19V9.53H1251.75Z"/>
+      <path opacity=".87" d="M1247.13 3.42H1257.81V4.94H1247.13Z"/>
+      <path id="cyan-lower-registration" opacity=".82" d="M1251.75 52.66H1253.19V60H1251.75Z"/>
+      <path opacity=".87" d="M1247.13 57.26H1257.81V58.78H1247.13Z"/>
+    </g>
+  </g>
+</svg>

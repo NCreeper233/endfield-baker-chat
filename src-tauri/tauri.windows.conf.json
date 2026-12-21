@@ -1,0 +1,15 @@
+{
+  "build": {
+    "beforeBuildCommand": "pnpm build --outDir .audit/windows-dist",
+    "frontendDist": "../.audit/windows-dist"
+  },
+  "bundle": {
+    "icon": ["icons/perlica-transparent.ico", "icons/perlica-transparent.png"],
+    "windows": {
+      "nsis": {
+        "installerIcon": "icons/perlica-transparent.ico",
+        "uninstallerIcon": "icons/perlica-transparent.ico"
+      }
+    }
+  }
+}

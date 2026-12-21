@@ -1,43 +1,46 @@
-# ---- 运行时 / 构建产物（删了能重建）----
-_runtime/
+# Dependencies
 node_modules/
+
+# Web build output and local backups
 dist/
-build/
-.venv/
-venv/
-__pycache__/
-*.py[cod]
-.pytest_cache/
-.mypy_cache/
-.ruff_cache/
-*.egg-info/
+dist_bak_*/
+releases/
+*.tsbuildinfo
 
-# ---- 客户端构建中间物 ----
-client/Android/app/src/main/assets/public/
-client/Android/.gradle/
-client/Android/app/build/
-client/Android/build/
-client/Android/local.properties
-client/Releases/
-client/Windows/installer/out/
-client/Windows/installer/payload/
-
-# ---- 密钥与本地配置（只提交样例）----
+# Local credentials, signing material and environment overrides
 .env
-.env.local
-*.env.local
-client/Android/keys/
-*.jks
+.env.*
+!.env.example
 *.keystore
+*.jks
 *.p12
 *.pfx
-.db_password
+.signing/
 
-# ---- 编辑器 / 系统 ----
-.DS_Store
-Thumbs.db
+# Local toolchain, caches and generated build intermediates
+.audit/
+src-tauri/target/
+src-tauri/target-*/
+src-tauri/gen/schemas/
+
+# Tauri / Android generated outputs
+src-tauri/gen/android/.gradle/
+src-tauri/gen/android/.kotlin/
+src-tauri/gen/android/.tauri/
+src-tauri/gen/android/build/
+src-tauri/gen/android/buildSrc/build/
+src-tauri/gen/android/app/build/
+src-tauri/gen/android/app/src/main/java/**/generated/
+src-tauri/gen/android/app/src/main/jniLibs/**/*.so
+src-tauri/gen/android/app/src/main/assets/public/
+src-tauri/gen/android/local.properties
+src-tauri/gen/android/key.properties
+src-tauri/gen/android/keystore.properties
+src-tauri/gen/android/tauri.settings.gradle
+
+# Editor and operating-system files
 .idea/
 .vscode/
-*.bak_*
-*.orig
-*.rej
+.DS_Store
+Thumbs.db
+*.log

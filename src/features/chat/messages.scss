@@ -1,0 +1,287 @@
+.history {
+  --u: calc(var(--unit) / 19.2);
+  --av: calc(98 * var(--u));
+  --line: calc(2 * var(--u));
+  --space: calc(4 * var(--u));
+  --offset: calc(25.064 * var(--u));
+  --tail: calc(8.2 * var(--u));
+  --cross: calc(33 * var(--u));
+  --same: calc(14 * var(--u));
+  --speaker: calc(60 * var(--u));
+  --lead: calc(54.58 * var(--u));
+  --round: calc(18 * var(--u));
+  --left: calc(98.62 * var(--u));
+  --right: calc(111.68 * var(--u));
+  --face: calc(8.46 * var(--u));
+  --self: calc(13.56 * var(--u));
+  --cap: calc(660 * var(--u));
+  --pad: calc(9 * var(--u)) calc(13 * var(--u));
+  --min: calc(51.76 * var(--u));
+  --fade-top-start: min(20%, calc(20 * var(--u)));
+  --fade-length: calc(40 * var(--u));
+  --fade-top-end: min(40%, var(--fade-length));
+  // Fully fade out 5 design pixels before the composer's 18px divider area.
+  --fade-bottom-solid: calc(23 * var(--u));
+  --fade-bottom-start: max(
+    60%,
+    calc(100% - var(--fade-bottom-solid) - var(--fade-length))
+  );
+  --fade-bottom-end: max(80%, calc(100% - var(--fade-bottom-solid)));
+  --history-mask: linear-gradient(
+    to bottom,
+    transparent var(--fade-top-start),
+    #000 var(--fade-top-end),
+    #000 var(--fade-bottom-start),
+    transparent var(--fade-bottom-end)
+  );
+  font-size: calc(var(--scale) * var(--u) * 20.88);
+  line-height: 1.5;
+  scrollbar-width: none;
+  overflow-y: auto;
+  overflow-x: hidden;
+  overscroll-behavior: contain;
+  overflow-anchor: none;
+  flex: 1;
+  min-height: 0;
+  padding-bottom: calc(100 * var(--u));
+  width: 99.17%;
+  -webkit-mask-image: var(--history-mask);
+  mask-image: var(--history-mask);
+
+  .exportHost & {
+    --fade-bottom-solid: calc(21.5 * var(--u));
+  }
+
+  > .loadEarlier {
+    display: flex;
+    width: max-content;
+    margin: var(--fade-top-end) auto 0;
+  }
+
+  @media (max-width: 768px), (pointer: coarse) and (max-height: 768px) {
+    &:not(.exportHost .history) {
+      --u: 1px;
+      --av: 72px;
+      --line: 1px;
+      --space: 3px;
+      --offset: 19.21px;
+      --cross: 26px;
+      --same: 12px;
+      --speaker: 42px;
+      --lead: 40px;
+      --round: 12px;
+      --left: 76.16px;
+      --right: 84px;
+      --face: 12px;
+      --self: 12px;
+      --cap: max(
+        140px,
+        100vw -
+          130px - env(safe-area-inset-left, 0px) - env(
+            safe-area-inset-right,
+            0px
+          )
+      );
+      --pad: 7px 10px;
+      --min: 40px;
+      // Keep the decoration clear of the readable portion of the first bubble.
+      // Keep scrolled content behind the frame's top border; the fade finishes
+      // well below the notch instead of letting bubble text clip the border.
+      --fade-top-start: 16px;
+      --fade-top-end: 80px;
+      width: 100%;
+      font-size: calc(var(--scale) * 14px);
+      line-height: calc(var(--scale) * 20px);
+      padding-bottom: calc(var(--fade-bottom-solid) + var(--fade-length) + 4px);
+    }
+  }
+}
+.row {
+  position: relative;
+  display: flex;
+  padding-top: var(--cross);
+  padding-left: var(--left);
+  &.mine {
+    justify-content: flex-end;
+    padding-left: 0;
+    padding-right: var(--right);
+  }
+  &[data-separation="first"] {
+    padding-top: calc(var(--lead) + var(--offset));
+  }
+  &[data-separation="same"] {
+    padding-top: var(--same);
+  }
+  &[data-separation="speaker"] {
+    padding-top: var(--speaker);
+  }
+}
+.portrait {
+  position: absolute;
+  left: var(--face);
+  width: var(--av);
+  height: var(--av);
+  margin-top: calc(0px - var(--offset));
+  transform: translate(calc(2.32653% + var(--u)), 3.22457%);
+  pointer-events: none;
+  &:before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: url("/materials/icon_virtualmouse_bg.webp") center/100% 100%;
+    opacity: 0.5;
+  }
+  > span,
+  > svg {
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%);
+    border-radius: 50%;
+  }
+  > span {
+    width: 62.04082%;
+    height: 61.42041%;
+    overflow: hidden;
+    img {
+      position: absolute;
+      max-width: none;
+    }
+  }
+  > svg {
+    width: calc(62.04082% + 2 * (var(--space) + var(--line)));
+    height: calc(61.42041% + 2 * (var(--space) + var(--line)));
+    overflow: visible;
+    stroke-width: var(--line);
+  }
+  &:after {
+    content: "";
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%);
+    width: calc(62.04082% + 2 * var(--space));
+    height: calc(61.42041% + 2 * var(--space));
+    border-radius: 50%;
+    box-shadow: calc(-2 * var(--u)) calc(-2 * var(--u)) calc(5 * var(--u)) #0009;
+  }
+}
+.mine .portrait {
+  left: auto;
+  right: var(--self);
+}
+button.portraitSwitch {
+  pointer-events: auto;
+  padding: 0;
+  border: 0;
+  border-radius: 50%;
+  background: none;
+  box-shadow: none;
+  user-select: none;
+
+  @media (hover: hover) and (pointer: fine) {
+    &:hover {
+      filter: brightness(1.12);
+      box-shadow: none;
+    }
+  }
+
+  &:active {
+    filter: brightness(0.85);
+  }
+}
+.row .bubble {
+  position: relative;
+  display: block;
+  white-space: pre-wrap;
+  word-break: break-word;
+  overflow-wrap: anywhere;
+  text-align: left;
+  background: none;
+  color: white;
+  padding: var(--pad);
+  min-width: var(--min);
+  max-width: var(--cap);
+  max-width: min(var(--cap), calc(100% - var(--tail)));
+  border-radius: var(--round);
+  margin-left: var(--tail);
+  filter: drop-shadow(0 4px 6px #00000059);
+  box-shadow: none;
+  > svg {
+    position: absolute;
+    top: 0;
+    right: 0;
+    width: calc(100% + var(--tail));
+    height: 100%;
+    overflow: visible;
+    fill: #464444;
+  }
+  > span {
+    position: relative;
+  }
+  img:not(.inlineEmoji) {
+    display: block;
+    max-width: 100%;
+    max-height: 240px;
+  }
+}
+.mine .bubble {
+  margin: 0 var(--tail) 0 0;
+  color: #000;
+  > svg {
+    left: 0;
+    right: auto;
+    transform: scaleX(-1);
+    fill: #f0eeee;
+  }
+}
+.selected .bubble path {
+  stroke: #ffef00;
+}
+.inlineEmoji {
+  height: 1em;
+  width: auto;
+  vertical-align: middle;
+  display: inline-block;
+}
+.selected .narration {
+  outline: 2px solid #ffef00;
+}
+.history .narration {
+  padding: var(--cross) 0 0;
+  max-width: var(--cap);
+}
+
+.history .narration {
+  text-align: center;
+  white-space: pre-line;
+  -webkit-user-select: text;
+  user-select: text;
+  &[data-entering="true"] {
+    animation: actionIn 300ms ease backwards;
+  }
+}
+.history .centeredLoading {
+  display: flex;
+  justify-content: center;
+  margin-top: calc(16 * var(--u));
+  color: rgba(255, 255, 255, 0.5);
+  animation: actionIn 300ms ease backwards;
+}
+@keyframes actionIn {
+  from {
+    opacity: 0;
+    transform: translateY(calc(4 * var(--u)));
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .history .centeredLoading,
+  .history .narration[data-entering="true"] {
+    animation: none;
+  }
+}
+
+.pendingReply,
+.centeredLoading {
+  pointer-events: none;
+}

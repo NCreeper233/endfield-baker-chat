@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1323" height="66" viewBox="0 0 1323 66">
+  <defs>
+    <clipPath id="group-rounded-outline">
+      <path d="M0 66V17C0 7.61 7.15 0 17 0H1304.6C1316.1 0 1323 6.15 1323 17.3V66Z" />
+    </clipPath>
+    <clipPath id="group-frame-content">
+      <path d="M2 65V17C2 8.72 8.72 2 17 2H1304.6C1314.18 2 1321 6.97 1321 17.3V65Z" />
+    </clipPath>
+    <clipPath id="group-frame-interior">
+      <path d="M1 65V17C1 7.32 7.54 0 17 0H1304.6C1315.37 0 1322 6.45 1322 17.3V65Z" />
+    </clipPath>
+    <circle id="group-grid-dot" r="1.23" fill="#000" opacity=".55" />
+    <g id="group-dot-column">
+      <use href="#group-grid-dot" />
+      <use href="#group-grid-dot" y="16.85" />
+      <use href="#group-grid-dot" y="33.7" />
+    </g>
+    <pattern id="group-angled-mesh" x="871.5" y="6.1" width="79" height="8.74" patternUnits="userSpaceOnUse">
+      <path fill="#484747" d="M0 0H1.43L10.78 8.3H9.23ZM10.68 0H13.12L21.59 8.3H19.18ZM21.5 0H25.05L32.81 8.38H29.03ZM32.17 0H37.52L43.21 8.53H38.59ZM41.67 0H49.64L53.93 8.74H46.18ZM52.47 0H61.01L64.18 8.74H55.57ZM63.79 0H73.01L75.31 8.74H65.16ZM75.15 0H79V8.74H76.27Z" />
+      <path d="M40.5 8.11H79" stroke="#302f2f" opacity=".31" stroke-width=".68" />
+    </pattern>
+    <linearGradient id="group-silhouette-banding-ramp" gradientUnits="userSpaceOnUse" x1="1084" y1="13" x2="1084" y2="55">
+      <stop stop-color="white" stop-opacity="0" />
+      <stop offset="1" stop-color="white" />
+    </linearGradient>
+    <mask id="group-silhouette-banding-fade" maskUnits="userSpaceOnUse" x="1061" y="7" width="104" height="49">
+      <rect x="1061" y="7" width="104" height="49" fill="url(#group-silhouette-banding-ramp)" />
+    </mask>
+    <clipPath id="group-left-member-torso"><rect x="1062" y="38" width="36" height="17" /></clipPath>
+    <pattern id="group-silhouette-banding" x="0" y="8.77" width="120" height="4.31" patternUnits="userSpaceOnUse">
+      <rect width="120" height="1.25" fill="#4b4a4a" opacity=".64" />
+    </pattern>
+    <path id="group-left-member-shape" d="M1078.76 31.61A11.52 11.52 0 1 1 1088.8 31.43C1091.66 32.48 1095.08 34.48 1097.18 37.05C1089.46 41.07 1084.9 47.3 1084.9 54.73H1062.86V50.84C1062.86 41.49 1069.65 34.78 1078.76 31.61Z" />
+    <path id="group-right-member-shape" d="M1135.19 31.48A11.55 11.55 0 1 1 1145.87 31.57C1155.13 34.88 1160.88 41.59 1161.1 50.84V54.52L1139.47 54.73C1138.78 47.12 1134.43 40.92 1126.72 36.92C1129.09 34.43 1132.21 32.58 1135.19 31.48Z" />
+  </defs>
+  <g clip-path="url(#group-rounded-outline)">
+    <g id="group-frame">
+      <rect id="group-outer-rim" width="1323" height="66" fill="#777676" />
+      <path id="group-left-bevel" fill="#6e6e6f" d="M0 65V17C0 7.61 7.15 0 17 0V2C8.72 2 2 8.72 2 17V65Z" />
+      <path id="group-top-rim" fill="#818181" d="M1 16.8C1 7.32 7.54 0 17 0H1304.6C1315.37 0 1322 6.45 1322 17.3H1321C1321.2 7.44 1314.84 1 1304.6 1H17C8.39 1 1.6 8.15 1.6 17Z" />
+      <path id="group-upper-shadow" fill="#5a5959" d="M2 17C2 8.16 8.72 1 17 1H1304.6C1314.84 1 1321.2 7.44 1321.2 17.3C1321 6.97 1314.18 2 1304.6 2H17C8.72 2 2 8.72 2 17Z" />
+      <path id="group-bottom-rim" fill="#838282" d="M1 65H1322L1321.8 66H1.1Z" />
+    </g>
+    <g id="group-base-panel" clip-path="url(#group-frame-content)">
+      <rect width="1323" height="66" fill="#3c3c3c" />
+      <path id="group-bottom-shadow" fill="#1d1d1d" d="M0 60H1044V65H0Z" />
+      <path id="group-bottom-rail" fill="#313131" d="M1044 60H1323V65H1044Z" />
+      <path id="group-bottom-rail-highlight" fill="#555555" d="M1044 64H1323V65H1044Z" />
+    </g>
+    </g>
+</svg>

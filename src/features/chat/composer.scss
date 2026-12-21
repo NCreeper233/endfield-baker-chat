@@ -1,0 +1,359 @@
+.conversation .composeShell {
+  --size: calc(46 * var(--u));
+  --inset: calc(17 * var(--u));
+  --font: calc(20.88 * var(--u));
+  --lines: 10;
+  --edge: calc(1.5 * var(--u));
+  --cell: calc(60 * var(--u));
+  --space: calc(16 * var(--u));
+  --py: calc(8 * var(--u));
+  --px: calc(28 * var(--u));
+  --icon: calc(8 * var(--u));
+  position: relative;
+  display: flex;
+  flex: none;
+  align-items: flex-end;
+  gap: var(--space);
+  margin: 0 var(--edge) var(--edge);
+  background: #303030;
+  border-radius: 0 0 calc(14.5 * var(--u)) calc(14.5 * var(--u));
+  padding: var(--inset) calc(24 * var(--u));
+  &:before {
+    content: "";
+    position: absolute;
+    bottom: calc(100% + 2 * var(--u));
+    left: calc(8 * var(--u));
+    right: calc(8 * var(--u));
+    height: calc(16 * var(--u));
+    background: url("/materials/choice_top_deco.svg") center/100% 100% no-repeat;
+    pointer-events: none;
+  }
+  .textField {
+    position: relative;
+    flex: 1;
+    min-width: 0;
+    textarea {
+      display: block;
+      width: 100%;
+      min-height: var(--size);
+      max-height: calc(var(--size) + (var(--lines) - 1) * var(--font) * 1.4);
+      padding: var(--py) calc(var(--size) + 8 * var(--u)) var(--py) var(--px);
+      resize: none;
+      border-radius: calc(var(--size) / 2);
+      background: #eceaea;
+      color: #191919;
+      box-shadow:
+        inset 0 0 0 var(--u) #ffffffbf,
+        0 3px 8px #0004;
+      font-size: var(--font);
+      line-height: 1.4;
+      outline: none;
+      scrollbar-width: none;
+      overflow-wrap: anywhere;
+      &::placeholder {
+        color: inherit;
+      }
+      &:read-only {
+        opacity: 0.5;
+      }
+    }
+    button {
+      position: absolute;
+      bottom: 0;
+      right: calc(4 * var(--u));
+      width: var(--size);
+      height: var(--size);
+      padding: var(--icon);
+      background: none;
+      filter: none;
+      box-shadow: none;
+      img {
+        width: 100%;
+        filter: brightness(0.267);
+        transition: filter 0.15s ease;
+      }
+      @media (hover: hover) and (pointer: fine) {
+        &:hover img {
+          filter: brightness(0.42);
+        }
+      }
+      i {
+        width: calc(14 * var(--u));
+        aspect-ratio: 1;
+        background: #a32c2c;
+        border-radius: 2px;
+      }
+    }
+  }
+  .moreTools {
+    flex: none;
+    width: var(--size);
+    height: var(--size);
+    border-radius: 50%;
+    padding: 0;
+    background: #eceaea;
+    box-shadow:
+      inset 0 0 0 var(--u) #ffffffb3,
+      0 3px 7px #0006;
+    position: relative;
+    filter: none;
+    i {
+      width: 54%;
+      height: 54%;
+      background:
+        linear-gradient(#404040, #404040) center/100% 22% no-repeat,
+        linear-gradient(#404040, #404040) center/22% 100% no-repeat;
+    }
+    &:after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      border-radius: 50%;
+      background: #0003;
+      opacity: 0;
+      transition: opacity 150ms ease;
+    }
+    @media (hover: hover) and (pointer: fine) {
+      &:hover:after {
+        opacity: 1;
+      }
+    }
+  }
+  .attached,
+  .composePop {
+    position: absolute;
+    bottom: calc(100% + 8px);
+    right: 12px;
+    max-height: min(var(--screen) * 0.6, calc(560 * var(--u)));
+    z-index: 12;
+  }
+  .toolsPop {
+    z-index: 13;
+    grid-template-columns: minmax(0, 1fr);
+    > button {
+      margin: 0;
+      text-align: left;
+      > svg {
+        display: block;
+        flex: 0 0 16px;
+        height: 16px;
+        width: 16px;
+        stroke-width: 1.75;
+      }
+    }
+    .mobileSettings {
+      display: none;
+    }
+  }
+  .attached,
+  .mention {
+    left: 24px;
+    right: auto;
+  }
+  .emojiSheet {
+    left: 0;
+    right: 0;
+    bottom: 100%;
+    background: #dedcdc;
+    border-radius: calc(16 * var(--u)) calc(16 * var(--u)) 0 0;
+    overflow: hidden;
+    transform-origin: bottom center;
+    animation: sheetOpen 0.16s ease-out both;
+    > div {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, var(--cell));
+      gap: var(--space);
+      justify-content: center;
+      overflow: auto;
+      max-height: inherit;
+      padding: calc(24 * var(--u));
+      scrollbar-width: thin;
+      animation: iconsShow 0.1s ease-out 0.16s both;
+    }
+    button {
+      padding: 0;
+      aspect-ratio: 1;
+      background: none;
+      border-radius: 8px;
+      img {
+        width: 100%;
+        height: 100%;
+        object-fit: contain;
+      }
+      @media (hover: hover) and (pointer: fine) {
+        &:hover {
+          background: #ffffff1f;
+          filter: none;
+          box-shadow: none;
+        }
+      }
+    }
+    &[data-leaving="true"] {
+      animation: sheetClose 0.16s ease-out both;
+      pointer-events: none;
+      > div {
+        animation: none;
+        opacity: 0;
+      }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      &,
+      > div {
+        animation: none;
+      }
+    }
+  }
+  @media (max-width: 768px), (pointer: coarse) and (max-height: 768px) {
+    --size: 36px;
+    --inset: 6.25px;
+    --font: 16px;
+    --lines: 2;
+    --space: 10px;
+    --cell: 46px;
+    --py: 6px;
+    --px: 16px;
+    --icon: 6px;
+    padding-inline: 12px;
+    border-radius: 0 0
+      max(0px, var(--chat-radius-right, 0px) - var(--edge))
+      max(0px, var(--chat-radius-left, 0px) - var(--edge));
+    .composePop {
+      max-height: calc(var(--view, var(--screen)) - var(--head) - 100px);
+    }
+    .toolsPop {
+      right: max(12px, env(safe-area-inset-right));
+      max-width: min(
+        320px,
+        calc(
+          100% - max(12px, env(safe-area-inset-right)) - max(
+              12px,
+              env(safe-area-inset-left)
+            )
+        )
+      );
+      min-width: min(
+        204px,
+        calc(
+          100% - max(12px, env(safe-area-inset-right)) - max(
+              12px,
+              env(safe-area-inset-left)
+            )
+        )
+      );
+      max-height: max(
+        88px,
+        calc(var(--view, var(--screen)) - var(--head) - 100px)
+      );
+      > button {
+        min-height: 46px;
+      }
+      .mobileSettings {
+        display: inline-flex;
+      }
+    }
+  }
+}
+@keyframes sheetOpen {
+  from {
+    transform: scaleY(0);
+  }
+}
+@keyframes sheetClose {
+  to {
+    transform: scaleY(0);
+  }
+}
+@keyframes iconsShow {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+.composeShell .expandField {
+  position: absolute;
+  top: 3px;
+  right: 12px;
+  width: 22px;
+  height: 22px;
+  background: #ffffff29;
+  color: #f0eeeed9;
+  transition: background 0.15s;
+  border-radius: 7px;
+  padding: 0;
+  z-index: 3;
+  i:before,
+  i:after {
+    content: "";
+    position: absolute;
+    left: 6px;
+    border: 5px solid transparent;
+  }
+  i:before {
+    top: -1px;
+    border-bottom-color: currentColor;
+  }
+  i:after {
+    bottom: -1px;
+    border-top-color: currentColor;
+  }
+}
+.conversation .composeShell[data-wide="true"] {
+  --sheet: calc(var(--view, var(--screen)) * 2 / 3);
+  min-height: 70.9px;
+  padding: 0 14px 11px;
+  .wideMask,
+  .wideSheet {
+    position: absolute;
+    inset: auto 0 0;
+    height: var(--sheet);
+    background: #303030;
+    animation: wideSlide 0.2s ease-out both;
+  }
+  .wideSheet {
+    border-radius: inherit;
+  }
+  .wideMask {
+    bottom: var(--sheet);
+    height: calc(var(--view, var(--screen)) - var(--sheet));
+    background: #0000006b;
+    animation: wideFade 0.18s ease-out both;
+  }
+  .textField {
+    position: absolute;
+    inset: auto 14px 58px;
+    textarea {
+      height: max(72px, var(--sheet) - 106px) !important;
+      max-height: none;
+      padding-block: 12px;
+    }
+  }
+  .expandField {
+    top: auto;
+    bottom: max(56px, var(--sheet) - 40px);
+    i:before {
+      top: auto;
+      bottom: 2px;
+    }
+    i:after {
+      bottom: auto;
+      top: 2px;
+    }
+  }
+  .actionMenu {
+    left: 14px;
+    right: auto;
+    bottom: 56px;
+  }
+}
+@keyframes wideSlide {
+  from {
+    transform: translateY(28px);
+  }
+}
+@keyframes wideFade {
+  from {
+    opacity: 0;
+  }
+}

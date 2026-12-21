@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="170" height="84" viewBox="0 0 170 84">
+  <g id="tweet-angled-ribbons" fill="#fff">
+    <path id="tweet-ribbon-descending" d="M0 0H47.85L95 72.08H47.1Z"/>
+    <path id="tweet-ribbon-ascending" d="M82.38 84L126.06 38.66H170V42.88L130.46 84Z"/>
+  </g>
+</svg>

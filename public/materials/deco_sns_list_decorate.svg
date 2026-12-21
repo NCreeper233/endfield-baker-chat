@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="60" height="8" viewBox="0 0 60 8">
+  <g id="list-status-mark" fill="#fff">
+    <ellipse id="list-status-dot-leading" cx="3.61" cy="4" rx="3.65" ry="3.98"/>
+    <ellipse id="list-status-dot-trailing" cx="12.94" cy="4" rx="3.66" ry="3.98"/>
+    <path id="list-status-capsule" fill-rule="evenodd"
+      d="M22.45 0H56.35A3.73 4 0 0 1 56.35 8H22.45A3.79 4 0 0 1 22.45 0Z
+         M22.12 3.02H56.62V4.98H22.12Z"/>
+    <rect id="list-status-capsule-inset" x="22.12" y="3.02" width="34.5" height="1.96" fill-opacity=".282"/>
+  </g>
+</svg>

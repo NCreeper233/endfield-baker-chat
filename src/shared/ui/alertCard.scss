@@ -1,0 +1,147 @@
+.ef-alert-modal-viewport,
+.bakerAlertShade {
+  --z-overlay: 700;
+}
+
+.bakerAlert.ef-banner-alert {
+  --font-sans: Harmony, sans-serif;
+  padding-top: 0;
+  overflow: hidden;
+  font-family: var(--font-sans);
+  font-size: 16px;
+  line-height: 1.55;
+  text-align: left;
+
+  &[data-open] {
+    animation: bakerAlertIn 150ms ease-out both;
+  }
+
+  &[data-ending-style] {
+    animation: bakerAlertOut 150ms ease-in both;
+  }
+
+  // The package animates inline opacity with WAAPI independently of the popup.
+  > :is(.ef-banner-alert__content, .ef-banner-alert__actions) {
+    opacity: 1 !important;
+    animation: none;
+  }
+
+  .ef-banner-alert__body {
+    padding: 16px 2px 0;
+    overflow-wrap: anywhere;
+
+    > p {
+      margin: 10px 0;
+      font-size: 14px;
+    }
+  }
+
+  .ef-rounded-button {
+    --button-fill: #f2f1ef;
+    --button-hover: #e4e2e0;
+    --button-pressed: #d7d5d3;
+    --button-border: #a0a2a3;
+    min-width: 0;
+    min-height: 38px;
+    padding: 5px 10px;
+    border-radius: 9999px;
+    cursor: pointer;
+    font-size: 14px;
+    color: #494748;
+    filter: none;
+    // Override the package's background and shadow keyframes on pointer hover.
+    background-color: var(--button-fill) !important;
+    box-shadow: inset 0 0 0 1px var(--button-border) !important;
+    transition: background-color 120ms ease-out;
+
+    &[data-variant="primary"] {
+      --button-fill: #2a2728;
+      --button-hover: #3a3738;
+      --button-pressed: #1c1a1a;
+      --button-border: #81807f;
+      color: #fff;
+    }
+
+    @media (hover: hover) and (pointer: fine) {
+      &:hover:not(:disabled) {
+        background-color: var(--button-hover) !important;
+        filter: none;
+      }
+    }
+
+    &:active:not(:disabled) {
+      background-color: var(--button-pressed) !important;
+    }
+
+    &:focus-visible {
+      outline: 2px solid #716a20;
+      outline-offset: 2px;
+    }
+  }
+
+  &[data-danger="true"] .ef-banner-alert__button[data-variant="primary"],
+  .bakerAlertAlternative[data-danger="true"] {
+    --button-fill: #802f32;
+    --button-hover: #91383b;
+    --button-pressed: #6f2629;
+    --button-border: #ab6263;
+    color: #fff;
+  }
+
+  &[data-alternative="true"] .ef-banner-alert__actions {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 8px;
+
+    > button {
+      width: 100%;
+      padding-inline: 4px;
+    }
+  }
+
+  &[data-alternative="double"] .ef-banner-alert__actions {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 8px;
+
+    > button {
+      width: 100%;
+      padding-inline: 4px;
+    }
+  }
+}
+
+.bakerAlertHeading {
+  margin-top: 7px;
+  margin-bottom: 14px;
+  font-size: 19px;
+  font-weight: 700;
+  line-height: 1.3;
+}
+
+@keyframes bakerAlertIn {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+}
+
+@keyframes bakerAlertOut {
+  to {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .bakerAlert.ef-banner-alert {
+    &[data-open],
+    &[data-ending-style] {
+      animation: none;
+    }
+
+    .ef-rounded-button {
+      transition: none;
+    }
+  }
+}

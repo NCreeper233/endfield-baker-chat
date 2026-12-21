@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1323" height="66" viewBox="0 0 1323 66">
+  <defs>
+    <clipPath id="cyan-rounded-outline">
+      <path d="M0 66V17C0 7.61 7.15 0 17 0H1304.6C1316.1 0 1323 6.15 1323 17.3V66Z" />
+    </clipPath>
+    <clipPath id="cyan-frame-content">
+      <path d="M2 65V17C2 8.72 8.72 2 17 2H1304.6C1314.18 2 1321 6.97 1321 17.3V65Z" />
+    </clipPath>
+    <clipPath id="cyan-frame-interior">
+      <path d="M1 65V17C1 7.32 7.54 0 17 0H1304.6C1315.37 0 1322 6.45 1322 17.3V65Z" />
+    </clipPath>
+    <circle id="cyan-grid-dot" r="1.23" fill="#000" opacity=".55" />
+    <g id="cyan-dot-column">
+      <use href="#cyan-grid-dot" />
+      <use href="#cyan-grid-dot" y="16.85" />
+      <use href="#cyan-grid-dot" y="33.7" />
+    </g>
+    <clipPath id="cyan-accent-height"><rect x="925" y="2" width="398" height="58" /></clipPath>
+    <clipPath id="cyan-left-edge-accent">
+      <path d="M1 65V16C1 10.5 4.6 5.5 9 3V65Z" />
+    </clipPath>
+    <clipPath id="cyan-filled-person-silhouette">
+      <path d="M1119.44 38.19A19.13 19.13 0 1 1 1144.32 38.19C1150.89 43.28 1154.74 50.87 1154.74 59.2V60H1109.23V59.2C1109.23 50.83 1113.08 43.16 1119.44 38.19Z" />
+    </clipPath>
+  </defs>
+  <g clip-path="url(#cyan-rounded-outline)">
+    <g id="cyan-frame">
+      <rect id="cyan-outer-rim" width="1323" height="66" fill="#777676" />
+      <path id="cyan-left-bevel" fill="#6e6e6f" d="M0 65V17C0 7.61 7.15 0 17 0V2C8.72 2 2 8.72 2 17V65Z" />
+      <path id="cyan-top-rim" fill="#818080" d="M1 16.8C1 7.32 7.54 0 17 0H1304.6C1315.37 0 1322 6.45 1322 17.3H1321C1321.2 7.44 1314.84 1 1304.6 1H17C8.39 1 1.6 8.15 1.6 17Z" />
+      <path id="cyan-upper-shadow" fill="#5a5959" d="M2 17C2 8.16 8.72 1 17 1H1304.6C1314.84 1 1321.2 7.44 1321.2 17.3C1321 6.97 1314.18 2 1304.6 2H17C8.72 2 2 8.72 2 17Z" />
+      <path id="cyan-bottom-rim" fill="#838383" d="M1 65H1322L1321.8 66H1.1Z" />
+    </g>
+    <g id="cyan-base-panel" clip-path="url(#cyan-frame-content)">
+      <rect width="1323" height="66" fill="#3c3c3c" />
+      <path id="cyan-bottom-shadow" fill="#1d1d1d" d="M0 59H1044V65H0Z" />
+      <path id="cyan-bottom-rail" fill="#313131" d="M1044 60H1323V65H1044Z" />
+      <path id="cyan-bottom-rail-highlight" fill="#535353" d="M1044 64H1323V65H1044Z" />
+    </g>
+    </g>
+</svg>

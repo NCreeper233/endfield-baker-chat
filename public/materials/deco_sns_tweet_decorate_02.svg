@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="542" height="118" viewBox="0 0 542 118">
+  <g id="ribbon-echoes" fill="#fff" fill-opacity=".349">
+    <path id="ribbon-upper-left-echo" d="M14.85 .13H133.11C105.24 24.6 64.31 29.47 45.5 28.84H.46Z"/>
+    <path id="ribbon-upper-right-echo" d="M225.6 .13H339.4C302.46 28 276.49 27.52 220.1 28.95H213.14Z"/>
+    <path id="ribbon-lower-left-echo" d="M90.7 117.87C98.41 108.38 122 89.64 151 89.64H185.65L171.8 117.87Z"/>
+    <path id="ribbon-lower-right-echo" d="M304.92 117.87C322.92 99.06 341.84 96.09 348 96.09H542V114.9L538.65 117.87Z"/>
+  </g>
+  <path id="ribbon-upper-overlap" fill="#fff" fill-opacity=".187" d="M225.6 .13H267.42L254.55 28.8H213.14Z"/>
+  <g id="ribbon-primary" fill="#fff">
+    <path id="ribbon-leading-cap" d="M14.85 .13H57.86L44.4 28.81H.46Z"/>
+    <path id="ribbon-left-sweep" d="M17.78 117.87C37.5 102.85 88.84 32.28 156.1 29.24H213.62L193.35 75.93C187.58 75.57 177.73 75.75 168.8 75.86C105.43 76.31 98.87 89.34 69 117.87Z"/>
+    <path id="ribbon-right-sweep" d="M229.72 117.87C279.64 60.13 306.47 30.36 357 30.36L542 29.25V80.47H359.3C321.57 79.48 302.51 97.81 284 117.87Z"/>
+  </g>
+</svg>

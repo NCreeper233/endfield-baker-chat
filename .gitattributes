@@ -17,6 +17,8 @@
 *.otf  binary
 *.jar  binary
 *.jks  binary
+*.keystore binary
+*.p12 binary
 *.zip  binary
 *.exe  binary
 *.apk  binary

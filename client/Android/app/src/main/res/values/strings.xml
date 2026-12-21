@@ -1,7 +1,0 @@
-<?xml version='1.0' encoding='utf-8'?>
-<resources>
-    <string name="app_name">Baker AI 4</string>
-    <string name="title_activity_main">Baker AI 4</string>
-    <string name="package_name">com.peilika.bakerai</string>
-    <string name="custom_url_scheme">com.peilika.bakerai</string>
-</resources>
